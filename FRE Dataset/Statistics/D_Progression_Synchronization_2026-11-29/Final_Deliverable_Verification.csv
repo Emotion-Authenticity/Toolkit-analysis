@@ -1,0 +1,802 @@
+check,passed,detail
+All dataset stages complete,True,"{'status': 'complete', 'dataset': 'FRE', 'trajectory_tests': 1044, 'synchronization_tests': 31068, 'figure_sets': 216}"
+Profile hypotheses,True,1044
+Synchronization hypotheses,True,31068
+Profile hypotheses unique,True,
+Synchronization hypotheses unique,True,
+trajectory p-value bounds,True,
+trajectory permutation grid,True,Plus-one Monte Carlo p-values
+"trajectory fixed-family BH ('final_half', 'intensity')",True,
+"trajectory fixed-family BH ('final_half', 'occurrence')",True,
+"trajectory fixed-family BH ('whole', 'intensity')",True,
+"trajectory fixed-family BH ('whole', 'occurrence')",True,
+trajectory significance flags,True,
+sync p-value bounds,True,
+sync permutation grid,True,Plus-one Monte Carlo p-values
+"sync fixed-family BH ('final_half', 'intensity', 'intensity_pearson')",True,
+"sync fixed-family BH ('final_half', 'intensity', 'intensity_spearman')",True,
+"sync fixed-family BH ('final_half', 'occurrence', 'activation_order')",True,
+"sync fixed-family BH ('final_half', 'occurrence', 'conditional_occurrence')",True,
+"sync fixed-family BH ('final_half', 'occurrence', 'cooccurrence')",True,
+"sync fixed-family BH ('final_half', 'occurrence', 'jaccard')",True,
+"sync fixed-family BH ('whole', 'intensity', 'intensity_pearson')",True,
+"sync fixed-family BH ('whole', 'intensity', 'intensity_spearman')",True,
+"sync fixed-family BH ('whole', 'occurrence', 'activation_order')",True,
+"sync fixed-family BH ('whole', 'occurrence', 'conditional_occurrence')",True,
+"sync fixed-family BH ('whole', 'occurrence', 'cooccurrence')",True,
+"sync fixed-family BH ('whole', 'occurrence', 'jaccard')",True,
+sync significance flags,True,
+Ten segments in computed\libreface\anger,True,
+Original positions continuous in computed\libreface\anger,True,
+All supplied positions assigned in computed\libreface\anger,True,
+Segment counts valid in computed\libreface\anger,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,6
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,1
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,6
+Ten segments in computed\libreface\disgust,True,
+Original positions continuous in computed\libreface\disgust,True,
+All supplied positions assigned in computed\libreface\disgust,True,
+Segment counts valid in computed\libreface\disgust,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,4
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,2
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,4
+Ten segments in computed\libreface\fear,True,
+Original positions continuous in computed\libreface\fear,True,
+All supplied positions assigned in computed\libreface\fear,True,
+Segment counts valid in computed\libreface\fear,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,6
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,4
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,6
+Ten segments in computed\libreface\happy,True,
+Original positions continuous in computed\libreface\happy,True,
+All supplied positions assigned in computed\libreface\happy,True,
+Segment counts valid in computed\libreface\happy,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,7
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,5
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,7
+Ten segments in computed\libreface\sad,True,
+Original positions continuous in computed\libreface\sad,True,
+All supplied positions assigned in computed\libreface\sad,True,
+Segment counts valid in computed\libreface\sad,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,4
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,3
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,4
+Ten segments in computed\libreface\surprise,True,
+Original positions continuous in computed\libreface\surprise,True,
+All supplied positions assigned in computed\libreface\surprise,True,
+Segment counts valid in computed\libreface\surprise,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,13
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,10
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,13
+Ten segments in computed\openface_2.2\anger,True,
+Original positions continuous in computed\openface_2.2\anger,True,
+All supplied positions assigned in computed\openface_2.2\anger,True,
+Segment counts valid in computed\openface_2.2\anger,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_pearson'}",True,35
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_spearman'}",True,35
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_pearson'}",True,34
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_spearman'}",True,34
+Ten segments in computed\openface_2.2\disgust,True,
+Original positions continuous in computed\openface_2.2\disgust,True,
+All supplied positions assigned in computed\openface_2.2\disgust,True,
+Segment counts valid in computed\openface_2.2\disgust,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_pearson'}",True,35
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_spearman'}",True,35
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_pearson'}",True,32
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_spearman'}",True,32
+Ten segments in computed\openface_2.2\fear,True,
+Original positions continuous in computed\openface_2.2\fear,True,
+All supplied positions assigned in computed\openface_2.2\fear,True,
+Segment counts valid in computed\openface_2.2\fear,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_pearson'}",True,35
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_spearman'}",True,35
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_pearson'}",True,31
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_spearman'}",True,31
+Ten segments in computed\openface_2.2\happy,True,
+Original positions continuous in computed\openface_2.2\happy,True,
+All supplied positions assigned in computed\openface_2.2\happy,True,
+Segment counts valid in computed\openface_2.2\happy,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_pearson'}",True,33
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_spearman'}",True,33
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_pearson'}",True,30
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_spearman'}",True,30
+Ten segments in computed\openface_2.2\sad,True,
+Original positions continuous in computed\openface_2.2\sad,True,
+All supplied positions assigned in computed\openface_2.2\sad,True,
+Segment counts valid in computed\openface_2.2\sad,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_pearson'}",True,33
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_spearman'}",True,33
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_pearson'}",True,31
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_spearman'}",True,31
+Ten segments in computed\openface_2.2\surprise,True,
+Original positions continuous in computed\openface_2.2\surprise,True,
+All supplied positions assigned in computed\openface_2.2\surprise,True,
+Segment counts valid in computed\openface_2.2\surprise,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_pearson'}",True,35
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'intensity_spearman'}",True,35
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_pearson'}",True,31
+"Actual-data W/r {'window': 'whole', 'measure': 'intensity', 'AU_A': 'AU01', 'AU_B': 'AU04', 'metric': 'intensity_spearman'}",True,31
+Ten segments in computed\openface_3.0\anger,True,
+Original positions continuous in computed\openface_3.0\anger,True,
+All supplied positions assigned in computed\openface_3.0\anger,True,
+Segment counts valid in computed\openface_3.0\anger,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,7
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,1
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,7
+Ten segments in computed\openface_3.0\disgust,True,
+Original positions continuous in computed\openface_3.0\disgust,True,
+All supplied positions assigned in computed\openface_3.0\disgust,True,
+Segment counts valid in computed\openface_3.0\disgust,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,5
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,5
+Ten segments in computed\openface_3.0\fear,True,
+Original positions continuous in computed\openface_3.0\fear,True,
+All supplied positions assigned in computed\openface_3.0\fear,True,
+Segment counts valid in computed\openface_3.0\fear,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,9
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,4
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,10
+Ten segments in computed\openface_3.0\happy,True,
+Original positions continuous in computed\openface_3.0\happy,True,
+All supplied positions assigned in computed\openface_3.0\happy,True,
+Segment counts valid in computed\openface_3.0\happy,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,3
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,1
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,3
+Ten segments in computed\openface_3.0\sad,True,
+Original positions continuous in computed\openface_3.0\sad,True,
+All supplied positions assigned in computed\openface_3.0\sad,True,
+Segment counts valid in computed\openface_3.0\sad,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,3
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,2
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,3
+Ten segments in computed\openface_3.0\surprise,True,
+Original positions continuous in computed\openface_3.0\surprise,True,
+All supplied positions assigned in computed\openface_3.0\surprise,True,
+Segment counts valid in computed\openface_3.0\surprise,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,16
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,15
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,18
+Ten segments in computed\py-feat\anger,True,
+Original positions continuous in computed\py-feat\anger,True,
+All supplied positions assigned in computed\py-feat\anger,True,
+Segment counts valid in computed\py-feat\anger,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,10
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,2
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,11
+Ten segments in computed\py-feat\disgust,True,
+Original positions continuous in computed\py-feat\disgust,True,
+All supplied positions assigned in computed\py-feat\disgust,True,
+Segment counts valid in computed\py-feat\disgust,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,14
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,2
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,14
+Ten segments in computed\py-feat\fear,True,
+Original positions continuous in computed\py-feat\fear,True,
+All supplied positions assigned in computed\py-feat\fear,True,
+Segment counts valid in computed\py-feat\fear,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,12
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,3
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,13
+Ten segments in computed\py-feat\happy,True,
+Original positions continuous in computed\py-feat\happy,True,
+All supplied positions assigned in computed\py-feat\happy,True,
+Segment counts valid in computed\py-feat\happy,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,19
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,6
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,19
+Ten segments in computed\py-feat\sad,True,
+Original positions continuous in computed\py-feat\sad,True,
+All supplied positions assigned in computed\py-feat\sad,True,
+Segment counts valid in computed\py-feat\sad,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,11
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,2
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,11
+Ten segments in computed\py-feat\surprise,True,
+Original positions continuous in computed\py-feat\surprise,True,
+All supplied positions assigned in computed\py-feat\surprise,True,
+Segment counts valid in computed\py-feat\surprise,True,
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'cooccurrence'}",True,37
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_B_given_A'}",True,18
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'conditional_A_given_B'}",True,5
+"Actual-data W/r {'window': 'whole', 'measure': 'occurrence', 'AU_A': 'AU01', 'AU_B': 'AU02', 'metric': 'jaccard'}",True,19
+216 progression figure specifications,True,216
+72 synchronization figure specifications,True,72
+300-DPI PNG Graphs\whole\libreface\happy\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\happy\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\happy\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\happy\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\happy\intensity_heatmap.png,True,"{'pixels': (4416, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\happy\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\happy\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\happy\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\happy\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\happy\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\happy\occurrence_heatmap.png,True,"{'pixels': (4421, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\happy\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\happy\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\happy\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\happy\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\happy\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\happy\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\happy\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\happy\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\happy\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\happy\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\happy\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\happy\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\happy\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\happy\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\happy\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\happy\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\happy\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\happy\occurrence_heatmap.png,True,"{'pixels': (4421, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\happy\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\happy\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\happy\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\happy\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\happy\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\happy\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\happy\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\sad\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\sad\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\sad\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\sad\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\sad\intensity_heatmap.png,True,"{'pixels': (4416, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\sad\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\sad\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\sad\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\sad\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\sad\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\sad\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\sad\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\sad\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\sad\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\sad\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\sad\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\sad\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\sad\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\sad\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\sad\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\sad\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\sad\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\sad\occurrence_heatmap.png,True,"{'pixels': (4423, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\sad\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\sad\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\sad\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\sad\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\sad\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\sad\occurrence_heatmap.png,True,"{'pixels': (4398, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\sad\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\sad\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\sad\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\sad\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\sad\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\sad\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\sad\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\anger\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\anger\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\anger\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\anger\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\anger\intensity_heatmap.png,True,"{'pixels': (4393, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\anger\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\anger\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\anger\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\anger\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\anger\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\anger\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\anger\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\anger\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\anger\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\anger\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\anger\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\anger\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\anger\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\anger\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\anger\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\anger\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\anger\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\anger\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\anger\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\anger\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\anger\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\anger\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\anger\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\anger\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\anger\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\anger\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\anger\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\anger\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\anger\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\anger\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\anger\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\disgust\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\disgust\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\disgust\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\disgust\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\disgust\intensity_heatmap.png,True,"{'pixels': (4393, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\disgust\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\disgust\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\disgust\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\disgust\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\disgust\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\disgust\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\disgust\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\disgust\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\disgust\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\disgust\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\disgust\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\disgust\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\disgust\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\disgust\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\disgust\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\disgust\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\disgust\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\disgust\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\disgust\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\disgust\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\disgust\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\disgust\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\disgust\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\disgust\occurrence_heatmap.png,True,"{'pixels': (4398, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\disgust\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\disgust\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\disgust\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\disgust\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\disgust\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\disgust\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\disgust\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\surprise\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\surprise\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\surprise\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\surprise\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\surprise\intensity_heatmap.png,True,"{'pixels': (4393, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\surprise\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\surprise\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\surprise\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\surprise\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\surprise\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\surprise\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\surprise\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\surprise\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\surprise\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\surprise\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\surprise\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\surprise\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\surprise\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\surprise\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\surprise\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\surprise\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\surprise\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\surprise\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\surprise\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\surprise\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\surprise\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\surprise\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\surprise\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\surprise\occurrence_heatmap.png,True,"{'pixels': (4421, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\surprise\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\surprise\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\surprise\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\surprise\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\surprise\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\surprise\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\surprise\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\fear\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\fear\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\fear\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\fear\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\fear\intensity_heatmap.png,True,"{'pixels': (4417, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\fear\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\libreface\fear\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\fear\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\libreface\fear\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\fear\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\libreface\fear\occurrence_heatmap.png,True,"{'pixels': (4398, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\libreface\fear\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\fear\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\fear\intensity_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\fear\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\fear\intensity_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\fear\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\fear\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\fear\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\fear\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\fear\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\fear\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_2.2\fear\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_2.2\fear\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\fear\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\fear\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\fear\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\fear\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\openface_3.0\fear\occurrence_heatmap.png,True,"{'pixels': (4398, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\openface_3.0\fear\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\fear\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\fear\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\fear\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\fear\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\whole\py-feat\fear\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\whole\py-feat\fear\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\happy\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\happy\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\happy\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\happy\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\happy\intensity_heatmap.png,True,"{'pixels': (4416, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\happy\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\happy\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\happy\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\happy\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\happy\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\happy\occurrence_heatmap.png,True,"{'pixels': (4421, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\happy\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\happy\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\happy\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\happy\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\happy\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\happy\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\happy\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\happy\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\happy\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\happy\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\happy\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\happy\occurrence_heatmap.png,True,"{'pixels': (4423, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\happy\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\happy\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\happy\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\happy\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\happy\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\happy\occurrence_heatmap.png,True,"{'pixels': (4421, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\happy\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\happy\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\happy\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\happy\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\happy\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\happy\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\happy\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\sad\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\sad\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\sad\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\sad\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\sad\intensity_heatmap.png,True,"{'pixels': (4393, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\sad\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\sad\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\sad\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\sad\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\sad\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\sad\occurrence_heatmap.png,True,"{'pixels': (4419, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\sad\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\sad\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\sad\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\sad\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\sad\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\sad\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\sad\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\sad\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\sad\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\sad\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\sad\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\sad\occurrence_heatmap.png,True,"{'pixels': (4423, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\sad\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\sad\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\sad\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\sad\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\sad\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\sad\occurrence_heatmap.png,True,"{'pixels': (4398, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\sad\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\sad\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\sad\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\sad\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\sad\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\sad\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\sad\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\anger\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\anger\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\anger\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\anger\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\anger\intensity_heatmap.png,True,"{'pixels': (4417, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\anger\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\anger\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\anger\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\anger\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\anger\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\anger\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\anger\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\anger\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\anger\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\anger\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\anger\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\anger\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\anger\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\anger\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\anger\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\anger\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\anger\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\anger\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\anger\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\anger\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\anger\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\anger\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\anger\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\anger\occurrence_heatmap.png,True,"{'pixels': (4398, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\anger\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\anger\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\anger\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\anger\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\anger\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\anger\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\anger\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\disgust\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\disgust\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\disgust\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\disgust\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\disgust\intensity_heatmap.png,True,"{'pixels': (4393, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\disgust\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\disgust\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\disgust\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\disgust\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\disgust\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\disgust\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\disgust\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\disgust\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\disgust\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\disgust\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\disgust\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\disgust\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\disgust\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\disgust\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\disgust\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\disgust\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\disgust\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\disgust\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\disgust\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\disgust\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\disgust\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\disgust\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\disgust\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\disgust\occurrence_heatmap.png,True,"{'pixels': (4421, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\disgust\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\disgust\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\disgust\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\disgust\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\disgust\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\disgust\occurrence_heatmap.png,True,"{'pixels': (4425, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\disgust\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\surprise\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\surprise\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\surprise\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\surprise\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\surprise\intensity_heatmap.png,True,"{'pixels': (4393, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\surprise\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\surprise\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\surprise\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\surprise\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\surprise\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\surprise\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\surprise\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\surprise\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\surprise\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\surprise\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\surprise\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\surprise\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\surprise\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\surprise\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\surprise\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\surprise\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\surprise\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\surprise\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\surprise\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\surprise\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\surprise\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\surprise\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\surprise\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\surprise\occurrence_heatmap.png,True,"{'pixels': (4397, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\surprise\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\surprise\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\surprise\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\surprise\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\surprise\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\surprise\occurrence_heatmap.png,True,"{'pixels': (4425, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\surprise\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\fear\intensity_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\fear\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\fear\intensity_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\fear\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\fear\intensity_heatmap.png,True,"{'pixels': (4393, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\fear\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\fear\occurrence_progression.png,True,"{'pixels': (4157, 2046), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\fear\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\fear\occurrence_difference.png,True,"{'pixels': (4135, 2024), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\fear\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\libreface\fear\occurrence_heatmap.png,True,"{'pixels': (4421, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\libreface\fear\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\fear\intensity_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\fear\intensity_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\fear\intensity_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\fear\intensity_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\fear\intensity_heatmap.png,True,"{'pixels': (4419, 1465), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\fear\intensity_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\fear\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\fear\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\fear\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\fear\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_2.2\fear\occurrence_heatmap.png,True,"{'pixels': (4424, 1550), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_2.2\fear\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\fear\occurrence_progression.png,True,"{'pixels': (4157, 1377), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\fear\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\fear\occurrence_difference.png,True,"{'pixels': (4135, 1369), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\fear\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\openface_3.0\fear\occurrence_heatmap.png,True,"{'pixels': (4421, 1192), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\openface_3.0\fear\occurrence_heatmap.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\fear\occurrence_progression.png,True,"{'pixels': (4157, 3382), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\fear\occurrence_progression.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\fear\occurrence_difference.png,True,"{'pixels': (4135, 3333), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\fear\occurrence_difference.pdf,True,
+300-DPI PNG Graphs\final_half\py-feat\fear\occurrence_heatmap.png,True,"{'pixels': (4426, 1721), 'dpi': (299.9994, 299.9994)}"
+PDF Graphs\final_half\py-feat\fear\occurrence_heatmap.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\happy\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\happy\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\happy\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\happy\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_3.0\happy\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_3.0\happy\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\py-feat\happy\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\py-feat\happy\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\happy\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\happy\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\happy\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\happy\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\sad\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\sad\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\sad\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\sad\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_3.0\sad\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_3.0\sad\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\py-feat\sad\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\py-feat\sad\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\sad\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\sad\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\sad\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\sad\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\anger\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\anger\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\anger\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\anger\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_3.0\anger\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_3.0\anger\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\py-feat\anger\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\py-feat\anger\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\anger\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\anger\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\anger\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\anger\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\disgust\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\disgust\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\disgust\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\disgust\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_3.0\disgust\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_3.0\disgust\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\py-feat\disgust\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\py-feat\disgust\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\disgust\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\disgust\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\disgust\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\disgust\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\surprise\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\surprise\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\surprise\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\surprise\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_3.0\surprise\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_3.0\surprise\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\py-feat\surprise\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\py-feat\surprise\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\surprise\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\surprise\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\surprise\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\surprise\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\fear\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\fear\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_2.2\fear\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_2.2\fear\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\openface_3.0\fear\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\openface_3.0\fear\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\py-feat\fear\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\py-feat\fear\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\fear\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\fear\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\whole\libreface\fear\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\whole\libreface\fear\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\happy\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\happy\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\happy\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\happy\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_3.0\happy\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_3.0\happy\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\py-feat\happy\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\py-feat\happy\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\happy\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\happy\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\happy\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\happy\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\sad\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\sad\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\sad\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\sad\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_3.0\sad\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_3.0\sad\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\py-feat\sad\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\py-feat\sad\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\sad\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\sad\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\sad\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\sad\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\anger\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\anger\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\anger\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\anger\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_3.0\anger\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_3.0\anger\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\py-feat\anger\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\py-feat\anger\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\anger\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\anger\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\anger\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\anger\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\disgust\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\disgust\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\disgust\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\disgust\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_3.0\disgust\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_3.0\disgust\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\py-feat\disgust\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\py-feat\disgust\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\disgust\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\disgust\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\disgust\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\disgust\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\surprise\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\surprise\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\surprise\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\surprise\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_3.0\surprise\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_3.0\surprise\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\py-feat\surprise\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\py-feat\surprise\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\surprise\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\surprise\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\surprise\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\surprise\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\fear\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\fear\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_2.2\fear\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_2.2\fear\intensity_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\openface_3.0\fear\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\openface_3.0\fear\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\py-feat\fear\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\py-feat\fear\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\fear\occurrence_synchronization.png,True,"{'pixels': (4456, 4840), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\fear\occurrence_synchronization.pdf,True,
+300-DPI PNG Synchronization_Graphs\final_half\libreface\fear\intensity_synchronization.png,True,"{'pixels': (4349, 2429), 'dpi': (299.9994, 299.9994)}"
+PDF Synchronization_Graphs\final_half\libreface\fear\intensity_synchronization.pdf,True,
+Consolidated workbook data rows,True,"{'xl/worksheets/sheet1.xml': 5, 'xl/worksheets/sheet2.xml': 16, 'xl/worksheets/sheet3.xml': 1044, 'xl/worksheets/sheet4.xml': 10440, 'xl/worksheets/sheet5.xml': 31068, 'xl/worksheets/sheet6.xml': 312, 'xl/worksheets/sheet7.xml': 1044, 'xl/worksheets/sheet8.xml': 5328, 'xl/worksheets/sheet9.xml': 1846}"
+Word report package,True,
+previous statistics unchanged,True,56
+frame outputs unchanged,True,1776
+Original numerical checks passed,True,1846

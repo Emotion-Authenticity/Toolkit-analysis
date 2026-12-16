@@ -1,0 +1,902 @@
+START libreface 1/fake/Angry 31 frames
+DONE libreface 1/fake/Angry: 31/31 valid (19.2s)
+START libreface 1/fake/Disgust 31 frames
+DONE libreface 1/fake/Disgust: 31/31 valid (9.0s)
+START libreface 1/fake/Fear 29 frames
+DONE libreface 1/fake/Fear: 29/29 valid (7.3s)
+START libreface 1/fake/Happy 26 frames
+DONE libreface 1/fake/Happy: 26/26 valid (6.9s)
+START libreface 1/fake/Sad 26 frames
+DONE libreface 1/fake/Sad: 26/26 valid (7.0s)
+START libreface 1/fake/Surprise 25 frames
+DONE libreface 1/fake/Surprise: 25/25 valid (6.5s)
+START libreface 1/real/Angry 31 frames
+DONE libreface 1/real/Angry: 31/31 valid (8.1s)
+START libreface 1/real/Disgust 34 frames
+DONE libreface 1/real/Disgust: 34/34 valid (9.1s)
+START libreface 1/real/Fear 30 frames
+DONE libreface 1/real/Fear: 30/30 valid (8.2s)
+START libreface 1/real/Happy 30 frames
+DONE libreface 1/real/Happy: 30/30 valid (7.9s)
+START libreface 1/real/Sad 30 frames
+DONE libreface 1/real/Sad: 30/30 valid (8.8s)
+START libreface 1/real/Surprise 29 frames
+Dropped 1 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 1/real/Surprise: 28/29 valid (8.6s)
+START libreface 2/fake/Angry 28 frames
+DONE libreface 2/fake/Angry: 28/28 valid (8.5s)
+START libreface 2/fake/Disgust 26 frames
+DONE libreface 2/fake/Disgust: 26/26 valid (7.5s)
+START libreface 2/fake/Fear 26 frames
+DONE libreface 2/fake/Fear: 26/26 valid (7.1s)
+START libreface 2/fake/Happy 31 frames
+DONE libreface 2/fake/Happy: 31/31 valid (8.8s)
+START libreface 2/fake/Sad 31 frames
+DONE libreface 2/fake/Sad: 31/31 valid (8.6s)
+START libreface 2/fake/Surprise 28 frames
+DONE libreface 2/fake/Surprise: 28/28 valid (7.8s)
+START libreface 2/real/Angry 27 frames
+DONE libreface 2/real/Angry: 27/27 valid (7.4s)
+START libreface 2/real/Disgust 26 frames
+DONE libreface 2/real/Disgust: 26/26 valid (7.1s)
+START libreface 2/real/Fear 26 frames
+DONE libreface 2/real/Fear: 26/26 valid (7.2s)
+START libreface 2/real/Happy 31 frames
+DONE libreface 2/real/Happy: 31/31 valid (8.3s)
+START libreface 2/real/Sad 31 frames
+DONE libreface 2/real/Sad: 31/31 valid (8.7s)
+START libreface 2/real/Surprise 28 frames
+DONE libreface 2/real/Surprise: 28/28 valid (7.6s)
+START libreface 3/fake/Angry 31 frames
+DONE libreface 3/fake/Angry: 31/31 valid (8.1s)
+START libreface 3/fake/Disgust 32 frames
+DONE libreface 3/fake/Disgust: 32/32 valid (8.0s)
+START libreface 3/fake/Fear 32 frames
+DONE libreface 3/fake/Fear: 32/32 valid (8.4s)
+START libreface 3/fake/Happy 31 frames
+DONE libreface 3/fake/Happy: 31/31 valid (8.2s)
+START libreface 3/fake/Sad 31 frames
+DONE libreface 3/fake/Sad: 31/31 valid (8.4s)
+START libreface 3/fake/Surprise 32 frames
+DONE libreface 3/fake/Surprise: 32/32 valid (9.9s)
+START libreface 3/real/Angry 32 frames
+DONE libreface 3/real/Angry: 32/32 valid (9.4s)
+START libreface 3/real/Disgust 33 frames
+DONE libreface 3/real/Disgust: 33/33 valid (8.8s)
+START libreface 3/real/Fear 33 frames
+DONE libreface 3/real/Fear: 33/33 valid (8.7s)
+START libreface 3/real/Happy 32 frames
+DONE libreface 3/real/Happy: 32/32 valid (8.4s)
+START libreface 3/real/Sad 32 frames
+DONE libreface 3/real/Sad: 32/32 valid (8.7s)
+START libreface 3/real/Surprise 32 frames
+DONE libreface 3/real/Surprise: 32/32 valid (9.3s)
+START libreface 4/fake/Angry 28 frames
+DONE libreface 4/fake/Angry: 28/28 valid (7.3s)
+START libreface 4/fake/Disgust 26 frames
+DONE libreface 4/fake/Disgust: 26/26 valid (6.6s)
+START libreface 4/fake/Happy 26 frames
+DONE libreface 4/fake/Happy: 26/26 valid (6.4s)
+START libreface 4/fake/Sad 28 frames
+DONE libreface 4/fake/Sad: 28/28 valid (7.2s)
+START libreface 4/fake/Scary (2) 26 frames
+DONE libreface 4/fake/Scary (2): 26/26 valid (6.5s)
+START libreface 4/fake/Surprise 26 frames
+DONE libreface 4/fake/Surprise: 26/26 valid (6.4s)
+START libreface 4/real/Angry 26 frames
+DONE libreface 4/real/Angry: 26/26 valid (6.3s)
+START libreface 4/real/Disgust 28 frames
+DONE libreface 4/real/Disgust: 28/28 valid (7.0s)
+START libreface 4/real/Happy 31 frames
+DONE libreface 4/real/Happy: 31/31 valid (8.1s)
+START libreface 4/real/Sad 27 frames
+DONE libreface 4/real/Sad: 27/27 valid (7.7s)
+START libreface 4/real/Scary (1) 26 frames
+DONE libreface 4/real/Scary (1): 26/26 valid (6.4s)
+START libreface 4/real/Surprise 26 frames
+DONE libreface 4/real/Surprise: 26/26 valid (6.5s)
+START libreface 5/fake/Angry 26 frames
+DONE libreface 5/fake/Angry: 26/26 valid (6.9s)
+START libreface 5/fake/Disgust 24 frames
+DONE libreface 5/fake/Disgust: 24/24 valid (9.0s)
+START libreface 5/fake/Fear 25 frames
+Dropped 1 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 5/fake/Fear: 24/25 valid (6.2s)
+START libreface 5/fake/Happy 29 frames
+DONE libreface 5/fake/Happy: 29/29 valid (7.6s)
+START libreface 5/fake/Sad 28 frames
+DONE libreface 5/fake/Sad: 28/28 valid (7.7s)
+START libreface 5/fake/Surprise 26 frames
+DONE libreface 5/fake/Surprise: 26/26 valid (7.8s)
+START libreface 5/real/Angry 26 frames
+DONE libreface 5/real/Angry: 26/26 valid (8.9s)
+START libreface 5/real/Disgust 29 frames
+DONE libreface 5/real/Disgust: 29/29 valid (7.3s)
+START libreface 5/real/Fear 25 frames
+DONE libreface 5/real/Fear: 25/25 valid (6.5s)
+START libreface 5/real/Happy 22 frames
+DONE libreface 5/real/Happy: 22/22 valid (5.8s)
+START libreface 5/real/Sad 28 frames
+DONE libreface 5/real/Sad: 28/28 valid (8.0s)
+START libreface 5/real/Surprise 26 frames
+DONE libreface 5/real/Surprise: 26/26 valid (9.8s)
+START libreface 6/fake/Anger 95 frames
+DONE libreface 6/fake/Anger: 95/95 valid (23.3s)
+START libreface 6/fake/Disgust 90 frames
+DONE libreface 6/fake/Disgust: 90/90 valid (23.9s)
+START libreface 6/fake/Fear 92 frames
+DONE libreface 6/fake/Fear: 92/92 valid (22.9s)
+START libreface 6/fake/Happy 101 frames
+DONE libreface 6/fake/Happy: 101/101 valid (25.7s)
+START libreface 6/fake/Sad 122 frames
+DONE libreface 6/fake/Sad: 122/122 valid (30.3s)
+START libreface 6/fake/Surprise 95 frames
+DONE libreface 6/fake/Surprise: 95/95 valid (24.6s)
+START libreface 6/real/Anger 92 frames
+DONE libreface 6/real/Anger: 92/92 valid (22.8s)
+START libreface 6/real/Disgust 91 frames
+DONE libreface 6/real/Disgust: 91/91 valid (22.0s)
+START libreface 6/real/Fear 90 frames
+DONE libreface 6/real/Fear: 90/90 valid (21.8s)
+START libreface 6/real/Happy 116 frames
+DONE libreface 6/real/Happy: 116/116 valid (27.7s)
+START libreface 6/real/Sad 105 frames
+DONE libreface 6/real/Sad: 105/105 valid (25.3s)
+START libreface 6/real/Surprise 102 frames
+DONE libreface 6/real/Surprise: 102/102 valid (23.7s)
+START libreface 7/fake/Angry 96 frames
+DONE libreface 7/fake/Angry: 96/96 valid (24.8s)
+START libreface 7/fake/Disgust 114 frames
+DONE libreface 7/fake/Disgust: 114/114 valid (30.7s)
+START libreface 7/fake/Fear 110 frames
+DONE libreface 7/fake/Fear: 110/110 valid (27.9s)
+START libreface 7/fake/Happy 91 frames
+DONE libreface 7/fake/Happy: 91/91 valid (22.4s)
+START libreface 7/fake/Sad 92 frames
+DONE libreface 7/fake/Sad: 92/92 valid (20.8s)
+START libreface 7/fake/Surprise 109 frames
+DONE libreface 7/fake/Surprise: 109/109 valid (25.2s)
+START libreface 7/real/Angry 89 frames
+Dropped 3 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 7/real/Angry: 86/89 valid (21.7s)
+START libreface 7/real/Disgust 97 frames
+DONE libreface 7/real/Disgust: 97/97 valid (21.3s)
+START libreface 7/real/Fear 103 frames
+DONE libreface 7/real/Fear: 103/103 valid (23.3s)
+START libreface 7/real/Happy 97 frames
+DONE libreface 7/real/Happy: 97/97 valid (21.3s)
+START libreface 7/real/Sad 92 frames
+DONE libreface 7/real/Sad: 92/92 valid (20.6s)
+START libreface 7/real/Surprise 109 frames
+DONE libreface 7/real/Surprise: 109/109 valid (27.5s)
+START libreface 8/fake/Angry 49 frames
+DONE libreface 8/fake/Angry: 49/49 valid (11.2s)
+START libreface 8/fake/Disgust 56 frames
+DONE libreface 8/fake/Disgust: 56/56 valid (12.6s)
+START libreface 8/fake/Fear 66 frames
+DONE libreface 8/fake/Fear: 66/66 valid (14.3s)
+START libreface 8/fake/Happy 57 frames
+DONE libreface 8/fake/Happy: 57/57 valid (13.5s)
+START libreface 8/fake/Sad 65 frames
+DONE libreface 8/fake/Sad: 65/65 valid (14.5s)
+START libreface 8/fake/Surprise 86 frames
+DONE libreface 8/fake/Surprise: 86/86 valid (19.7s)
+START libreface 8/real/Angry 61 frames
+DONE libreface 8/real/Angry: 61/61 valid (13.8s)
+START libreface 8/real/Disgust 55 frames
+DONE libreface 8/real/Disgust: 55/55 valid (12.9s)
+START libreface 8/real/Fear 65 frames
+DONE libreface 8/real/Fear: 65/65 valid (14.8s)
+START libreface 8/real/Happy 57 frames
+DONE libreface 8/real/Happy: 57/57 valid (15.7s)
+START libreface 8/real/Sad 66 frames
+DONE libreface 8/real/Sad: 66/66 valid (15.6s)
+START libreface 8/real/Surprise 64 frames
+DONE libreface 8/real/Surprise: 64/64 valid (15.5s)
+START libreface 9/fake/Angry 52 frames
+DONE libreface 9/fake/Angry: 52/52 valid (38.0s)
+START libreface 9/fake/Disgust 31 frames
+DONE libreface 9/fake/Disgust: 31/31 valid (15.4s)
+START libreface 9/fake/Fear 51 frames
+DONE libreface 9/fake/Fear: 51/51 valid (21.5s)
+START libreface 9/fake/Happy 26 frames
+DONE libreface 9/fake/Happy: 26/26 valid (6.0s)
+START libreface 9/fake/Sad 52 frames
+DONE libreface 9/fake/Sad: 52/52 valid (15.8s)
+START libreface 9/fake/Surprise 48 frames
+DONE libreface 9/fake/Surprise: 48/48 valid (10.9s)
+START libreface 9/real/Angry 58 frames
+DONE libreface 9/real/Angry: 58/58 valid (17.1s)
+START libreface 9/real/Disgust 31 frames
+DONE libreface 9/real/Disgust: 31/31 valid (13.3s)
+START libreface 9/real/Fear 44 frames
+DONE libreface 9/real/Fear: 44/44 valid (10.8s)
+START libreface 9/real/Happy 24 frames
+DONE libreface 9/real/Happy: 24/24 valid (5.7s)
+START libreface 9/real/Sad 34 frames
+DONE libreface 9/real/Sad: 34/34 valid (9.1s)
+START libreface 9/real/Surprise 33 frames
+DONE libreface 9/real/Surprise: 33/33 valid (7.9s)
+START libreface 10/fake/Angry 69 frames
+DONE libreface 10/fake/Angry: 69/69 valid (15.4s)
+START libreface 10/fake/Disgust 54 frames
+DONE libreface 10/fake/Disgust: 54/54 valid (12.0s)
+START libreface 10/fake/Fear 53 frames
+DONE libreface 10/fake/Fear: 53/53 valid (11.9s)
+START libreface 10/fake/Happy 55 frames
+DONE libreface 10/fake/Happy: 55/55 valid (12.1s)
+START libreface 10/fake/Sad 64 frames
+DONE libreface 10/fake/Sad: 64/64 valid (15.4s)
+START libreface 10/fake/Surprise 53 frames
+DONE libreface 10/fake/Surprise: 53/53 valid (12.3s)
+START libreface 10/real/Angry 114 frames
+DONE libreface 10/real/Angry: 114/114 valid (23.8s)
+START libreface 10/real/Disgust 91 frames
+DONE libreface 10/real/Disgust: 91/91 valid (18.8s)
+START libreface 10/real/Fear 90 frames
+DONE libreface 10/real/Fear: 90/90 valid (18.5s)
+START libreface 10/real/Happy 97 frames
+DONE libreface 10/real/Happy: 97/97 valid (22.0s)
+START libreface 10/real/Sad 96 frames
+DONE libreface 10/real/Sad: 96/96 valid (20.0s)
+START libreface 10/real/Surprise 80 frames
+DONE libreface 10/real/Surprise: 80/80 valid (16.9s)
+START libreface 11/fake/Angry 83 frames
+DONE libreface 11/fake/Angry: 83/83 valid (19.7s)
+START libreface 11/fake/Disgust 79 frames
+DONE libreface 11/fake/Disgust: 79/79 valid (18.3s)
+START libreface 11/fake/Fear 85 frames
+DONE libreface 11/fake/Fear: 85/85 valid (19.7s)
+START libreface 11/fake/Happy 74 frames
+DONE libreface 11/fake/Happy: 74/74 valid (17.3s)
+START libreface 11/fake/Sad 60 frames
+DONE libreface 11/fake/Sad: 60/60 valid (13.8s)
+START libreface 11/fake/Surprise 69 frames
+DONE libreface 11/fake/Surprise: 69/69 valid (16.5s)
+START libreface 11/real/Angry 85 frames
+DONE libreface 11/real/Angry: 85/85 valid (19.2s)
+START libreface 11/real/Disgust 74 frames
+DONE libreface 11/real/Disgust: 74/74 valid (17.0s)
+START libreface 11/real/Fear 88 frames
+DONE libreface 11/real/Fear: 88/88 valid (20.2s)
+START libreface 11/real/Happy 63 frames
+DONE libreface 11/real/Happy: 63/63 valid (14.3s)
+START libreface 11/real/Sad 88 frames
+DONE libreface 11/real/Sad: 88/88 valid (20.7s)
+START libreface 11/real/Surprise 89 frames
+DONE libreface 11/real/Surprise: 89/89 valid (19.8s)
+START libreface 12/fake/Angry 111 frames
+DONE libreface 12/fake/Angry: 111/111 valid (22.7s)
+START libreface 12/fake/Disgust 132 frames
+DONE libreface 12/fake/Disgust: 132/132 valid (27.6s)
+START libreface 12/fake/Fear 119 frames
+DONE libreface 12/fake/Fear: 119/119 valid (26.6s)
+START libreface 12/fake/Happy 90 frames
+DONE libreface 12/fake/Happy: 90/90 valid (19.7s)
+START libreface 12/fake/Sad 90 frames
+DONE libreface 12/fake/Sad: 90/90 valid (19.7s)
+START libreface 12/fake/Surprise 55 frames
+DONE libreface 12/fake/Surprise: 55/55 valid (13.1s)
+START libreface 12/real/Angry 133 frames
+DONE libreface 12/real/Angry: 133/133 valid (26.6s)
+START libreface 12/real/Disgust 139 frames
+DONE libreface 12/real/Disgust: 139/139 valid (28.9s)
+START libreface 12/real/Fear 118 frames
+DONE libreface 12/real/Fear: 118/118 valid (25.1s)
+START libreface 12/real/Happy 106 frames
+DONE libreface 12/real/Happy: 106/106 valid (23.0s)
+START libreface 12/real/Sad 99 frames
+DONE libreface 12/real/Sad: 99/99 valid (22.1s)
+START libreface 12/real/Surprise 80 frames
+Dropped 1 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 12/real/Surprise: 79/80 valid (17.9s)
+START libreface 13/fake/Angry 109 frames
+DONE libreface 13/fake/Angry: 109/109 valid (25.0s)
+START libreface 13/fake/Disgust 117 frames
+DONE libreface 13/fake/Disgust: 117/117 valid (27.3s)
+START libreface 13/fake/Fear 121 frames
+DONE libreface 13/fake/Fear: 121/121 valid (27.5s)
+START libreface 13/fake/Happy 80 frames
+DONE libreface 13/fake/Happy: 80/80 valid (18.2s)
+START libreface 13/fake/Sad 100 frames
+DONE libreface 13/fake/Sad: 100/100 valid (23.0s)
+START libreface 13/fake/Surprise 109 frames
+DONE libreface 13/fake/Surprise: 109/109 valid (34.2s)
+START libreface 13/real/Angry 152 frames
+DONE libreface 13/real/Angry: 152/152 valid (36.8s)
+START libreface 13/real/Disgust 118 frames
+DONE libreface 13/real/Disgust: 118/118 valid (27.2s)
+START libreface 13/real/Fear 123 frames
+DONE libreface 13/real/Fear: 123/123 valid (27.0s)
+START libreface 13/real/Happy 99 frames
+DONE libreface 13/real/Happy: 99/99 valid (21.7s)
+START libreface 13/real/Sad 107 frames
+Dropped 1 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 13/real/Sad: 106/107 valid (30.9s)
+START libreface 13/real/Surprise 99 frames
+DONE libreface 13/real/Surprise: 99/99 valid (21.6s)
+START libreface 14/fake/Angry 100 frames
+DONE libreface 14/fake/Angry: 100/100 valid (22.8s)
+START libreface 14/fake/Disgust 101 frames
+DONE libreface 14/fake/Disgust: 101/101 valid (22.2s)
+START libreface 14/fake/Fear 100 frames
+DONE libreface 14/fake/Fear: 100/100 valid (22.1s)
+START libreface 14/fake/Happy 100 frames
+DONE libreface 14/fake/Happy: 100/100 valid (22.2s)
+START libreface 14/fake/Sad 99 frames
+DONE libreface 14/fake/Sad: 99/99 valid (21.8s)
+START libreface 14/fake/Surprise 99 frames
+DONE libreface 14/fake/Surprise: 99/99 valid (22.7s)
+START libreface 14/real/Angry 122 frames
+DONE libreface 14/real/Angry: 122/122 valid (26.4s)
+START libreface 14/real/Disgust 99 frames
+DONE libreface 14/real/Disgust: 99/99 valid (21.8s)
+START libreface 14/real/Fear 121 frames
+DONE libreface 14/real/Fear: 121/121 valid (27.7s)
+START libreface 14/real/Happy 104 frames
+DONE libreface 14/real/Happy: 104/104 valid (23.7s)
+START libreface 14/real/Sad 115 frames
+DONE libreface 14/real/Sad: 115/115 valid (26.8s)
+START libreface 14/real/Surprise 109 frames
+DONE libreface 14/real/Surprise: 109/109 valid (24.5s)
+START libreface 15/fake/Angry 127 frames
+DONE libreface 15/fake/Angry: 127/127 valid (27.8s)
+START libreface 15/fake/Disgust 99 frames
+DONE libreface 15/fake/Disgust: 99/99 valid (21.5s)
+START libreface 15/fake/Fear 133 frames
+DONE libreface 15/fake/Fear: 133/133 valid (28.3s)
+START libreface 15/fake/Happy 48 frames
+DONE libreface 15/fake/Happy: 48/48 valid (11.0s)
+START libreface 15/fake/Sad 105 frames
+DONE libreface 15/fake/Sad: 105/105 valid (23.0s)
+START libreface 15/fake/Surprise 109 frames
+DONE libreface 15/fake/Surprise: 109/109 valid (24.4s)
+START libreface 15/real/Angry 106 frames
+DONE libreface 15/real/Angry: 106/106 valid (23.0s)
+START libreface 15/real/Disgust 115 frames
+DONE libreface 15/real/Disgust: 115/115 valid (25.4s)
+START libreface 15/real/Fear 106 frames
+DONE libreface 15/real/Fear: 106/106 valid (22.6s)
+START libreface 15/real/Happy 106 frames
+DONE libreface 15/real/Happy: 106/106 valid (23.5s)
+START libreface 15/real/Sad 97 frames
+DONE libreface 15/real/Sad: 97/97 valid (21.4s)
+START libreface 15/real/Surprise 103 frames
+DONE libreface 15/real/Surprise: 103/103 valid (23.4s)
+START libreface 16/fake/Angry 66 frames
+DONE libreface 16/fake/Angry: 66/66 valid (92.4s)
+START libreface 16/fake/Disgust 59 frames
+DONE libreface 16/fake/Disgust: 59/59 valid (95.0s)
+START libreface 16/fake/Fear 72 frames
+DONE libreface 16/fake/Fear: 72/72 valid (108.8s)
+START libreface 16/fake/Happy 45 frames
+DONE libreface 16/fake/Happy: 45/45 valid (70.9s)
+START libreface 16/fake/Sad 57 frames
+DONE libreface 16/fake/Sad: 57/57 valid (59.8s)
+START libreface 16/fake/Surprise 43 frames
+DONE libreface 16/fake/Surprise: 43/43 valid (30.9s)
+START libreface 16/real/Angry 102 frames
+DONE libreface 16/real/Angry: 102/102 valid (25.2s)
+START libreface 16/real/Disgust 59 frames
+DONE libreface 16/real/Disgust: 59/59 valid (90.5s)
+START libreface 16/real/Fear 70 frames
+DONE libreface 16/real/Fear: 70/70 valid (103.7s)
+START libreface 16/real/Happy 46 frames
+DONE libreface 16/real/Happy: 46/46 valid (71.1s)
+START libreface 16/real/Sad 69 frames
+DONE libreface 16/real/Sad: 69/69 valid (79.9s)
+START libreface 16/real/Surprise 47 frames
+DONE libreface 16/real/Surprise: 47/47 valid (50.5s)
+START libreface 17/fake/Angry 114 frames
+DONE libreface 17/fake/Angry: 114/114 valid (24.4s)
+START libreface 17/fake/Disgust 87 frames
+DONE libreface 17/fake/Disgust: 87/87 valid (17.8s)
+START libreface 17/fake/Fear 97 frames
+DONE libreface 17/fake/Fear: 97/97 valid (20.0s)
+START libreface 17/fake/Happy 84 frames
+DONE libreface 17/fake/Happy: 84/84 valid (17.7s)
+START libreface 17/fake/Sad 89 frames
+DONE libreface 17/fake/Sad: 89/89 valid (18.6s)
+START libreface 17/fake/Surprise 98 frames
+DONE libreface 17/fake/Surprise: 98/98 valid (21.6s)
+START libreface 17/real/Angry 124 frames
+DONE libreface 17/real/Angry: 124/124 valid (26.0s)
+START libreface 17/real/Disgust 94 frames
+DONE libreface 17/real/Disgust: 94/94 valid (20.7s)
+START libreface 17/real/Fear 123 frames
+DONE libreface 17/real/Fear: 123/123 valid (26.7s)
+START libreface 17/real/Happy 101 frames
+DONE libreface 17/real/Happy: 101/101 valid (21.0s)
+START libreface 17/real/Sad 84 frames
+DONE libreface 17/real/Sad: 84/84 valid (17.8s)
+START libreface 17/real/Surprise 110 frames
+DONE libreface 17/real/Surprise: 110/110 valid (22.6s)
+START libreface 18/fake/Angry 84 frames
+Dropped 9 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 18/fake/Angry: 75/84 valid (16.1s)
+START libreface 18/fake/Disgust 86 frames
+DONE libreface 18/fake/Disgust: 86/86 valid (17.4s)
+START libreface 18/fake/Fear 129 frames
+Dropped 5 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 18/fake/Fear: 124/129 valid (25.5s)
+START libreface 18/fake/Happy 94 frames
+Dropped 6 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 18/fake/Happy: 88/94 valid (18.4s)
+START libreface 18/fake/Sad 86 frames
+DONE libreface 18/fake/Sad: 86/86 valid (18.4s)
+START libreface 18/fake/Surprise 96 frames
+Dropped 12 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 18/fake/Surprise: 84/96 valid (17.9s)
+START libreface 18/real/Angry 98 frames
+Dropped 4 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 18/real/Angry: 94/98 valid (22.5s)
+START libreface 18/real/Disgust 99 frames
+DONE libreface 18/real/Disgust: 99/99 valid (21.6s)
+START libreface 18/real/Fear 122 frames
+DONE libreface 18/real/Fear: 122/122 valid (25.9s)
+START libreface 18/real/Happy 122 frames
+Dropped 12 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 18/real/Happy: 110/122 valid (23.1s)
+START libreface 18/real/Sad 126 frames
+Dropped 3 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 18/real/Sad: 123/126 valid (26.3s)
+START libreface 18/real/Surprise 101 frames
+Dropped 4 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 18/real/Surprise: 97/101 valid (20.6s)
+START libreface 19/fake/Angry 97 frames
+DONE libreface 19/fake/Angry: 97/97 valid (21.4s)
+START libreface 19/fake/Disgust 97 frames
+DONE libreface 19/fake/Disgust: 97/97 valid (21.4s)
+START libreface 19/fake/Fear 90 frames
+DONE libreface 19/fake/Fear: 90/90 valid (19.6s)
+START libreface 19/fake/Happy 101 frames
+DONE libreface 19/fake/Happy: 101/101 valid (21.9s)
+START libreface 19/fake/Sad 102 frames
+DONE libreface 19/fake/Sad: 102/102 valid (23.3s)
+START libreface 19/fake/Surprise 98 frames
+DONE libreface 19/fake/Surprise: 98/98 valid (22.1s)
+START libreface 19/real/Angry 117 frames
+DONE libreface 19/real/Angry: 117/117 valid (26.9s)
+START libreface 19/real/Disgust 98 frames
+DONE libreface 19/real/Disgust: 98/98 valid (22.4s)
+START libreface 19/real/Fear 122 frames
+DONE libreface 19/real/Fear: 122/122 valid (27.5s)
+START libreface 19/real/Happy 121 frames
+DONE libreface 19/real/Happy: 121/121 valid (28.3s)
+START libreface 19/real/Sad 121 frames
+DONE libreface 19/real/Sad: 121/121 valid (27.1s)
+START libreface 19/real/Surprise 109 frames
+DONE libreface 19/real/Surprise: 109/109 valid (24.5s)
+START libreface 20/fake/Angry 97 frames
+DONE libreface 20/fake/Angry: 97/97 valid (21.0s)
+START libreface 20/fake/Disgust 91 frames
+DONE libreface 20/fake/Disgust: 91/91 valid (19.2s)
+START libreface 20/fake/Fear 103 frames
+DONE libreface 20/fake/Fear: 103/103 valid (22.0s)
+START libreface 20/fake/Happy 94 frames
+DONE libreface 20/fake/Happy: 94/94 valid (19.9s)
+START libreface 20/fake/Sad 99 frames
+DONE libreface 20/fake/Sad: 99/99 valid (21.4s)
+START libreface 20/fake/Surprise 97 frames
+DONE libreface 20/fake/Surprise: 97/97 valid (21.0s)
+START libreface 20/real/Angry 121 frames
+DONE libreface 20/real/Angry: 121/121 valid (25.2s)
+START libreface 20/real/Disgust 95 frames
+DONE libreface 20/real/Disgust: 95/95 valid (19.9s)
+START libreface 20/real/Fear 119 frames
+DONE libreface 20/real/Fear: 119/119 valid (26.3s)
+START libreface 20/real/Happy 121 frames
+DONE libreface 20/real/Happy: 121/121 valid (26.4s)
+START libreface 20/real/Sad 118 frames
+DONE libreface 20/real/Sad: 118/118 valid (26.2s)
+START libreface 20/real/Surprise 103 frames
+DONE libreface 20/real/Surprise: 103/103 valid (21.7s)
+START libreface 21/fake/Angry 73 frames
+DONE libreface 21/fake/Angry: 73/73 valid (15.5s)
+START libreface 21/fake/Disgust 73 frames
+DONE libreface 21/fake/Disgust: 73/73 valid (15.5s)
+START libreface 21/fake/Fear 73 frames
+DONE libreface 21/fake/Fear: 73/73 valid (16.1s)
+START libreface 21/fake/Happy 73 frames
+DONE libreface 21/fake/Happy: 73/73 valid (15.6s)
+START libreface 21/fake/Sad 73 frames
+DONE libreface 21/fake/Sad: 73/73 valid (17.5s)
+START libreface 21/fake/Surprise 74 frames
+DONE libreface 21/fake/Surprise: 74/74 valid (16.3s)
+START libreface 21/real/Angry 72 frames
+DONE libreface 21/real/Angry: 72/72 valid (14.5s)
+START libreface 21/real/Disgust 71 frames
+DONE libreface 21/real/Disgust: 71/71 valid (14.8s)
+START libreface 21/real/Fear 73 frames
+DONE libreface 21/real/Fear: 73/73 valid (14.7s)
+START libreface 21/real/Happy 73 frames
+DONE libreface 21/real/Happy: 73/73 valid (15.9s)
+START libreface 21/real/Sad 75 frames
+DONE libreface 21/real/Sad: 75/75 valid (15.8s)
+START libreface 21/real/Surprise 74 frames
+DONE libreface 21/real/Surprise: 74/74 valid (16.6s)
+START libreface 22/fake/Angry 73 frames
+DONE libreface 22/fake/Angry: 73/73 valid (17.7s)
+START libreface 22/fake/Disgust 74 frames
+DONE libreface 22/fake/Disgust: 74/74 valid (16.9s)
+START libreface 22/fake/Fear 73 frames
+DONE libreface 22/fake/Fear: 73/73 valid (16.8s)
+START libreface 22/fake/Happy 74 frames
+DONE libreface 22/fake/Happy: 74/74 valid (16.6s)
+START libreface 22/fake/Sad 74 frames
+DONE libreface 22/fake/Sad: 74/74 valid (17.3s)
+START libreface 22/fake/Surprise 75 frames
+DONE libreface 22/fake/Surprise: 75/75 valid (16.9s)
+START libreface 22/real/Angry 73 frames
+DONE libreface 22/real/Angry: 73/73 valid (16.1s)
+START libreface 22/real/Disgust 74 frames
+DONE libreface 22/real/Disgust: 74/74 valid (16.3s)
+START libreface 22/real/Fear 74 frames
+DONE libreface 22/real/Fear: 74/74 valid (56.8s)
+START libreface 22/real/Happy 74 frames
+DONE libreface 22/real/Happy: 74/74 valid (22.2s)
+START libreface 22/real/Sad 73 frames
+DONE libreface 22/real/Sad: 73/73 valid (15.8s)
+START libreface 22/real/Surprise 73 frames
+DONE libreface 22/real/Surprise: 73/73 valid (75.2s)
+START libreface 23/fake/Angry 78 frames
+DONE libreface 23/fake/Angry: 78/78 valid (17.9s)
+START libreface 23/fake/Disgust 83 frames
+DONE libreface 23/fake/Disgust: 83/83 valid (18.5s)
+START libreface 23/fake/Fear 85 frames
+DONE libreface 23/fake/Fear: 85/85 valid (19.7s)
+START libreface 23/fake/Happy 89 frames
+DONE libreface 23/fake/Happy: 89/89 valid (19.8s)
+START libreface 23/fake/Sad 84 frames
+DONE libreface 23/fake/Sad: 84/84 valid (18.6s)
+START libreface 23/fake/Surprise 85 frames
+DONE libreface 23/fake/Surprise: 85/85 valid (19.0s)
+START libreface 23/real/Angry 98 frames
+DONE libreface 23/real/Angry: 98/98 valid (21.9s)
+START libreface 23/real/Disgust 86 frames
+DONE libreface 23/real/Disgust: 86/86 valid (20.1s)
+START libreface 23/real/Fear 82 frames
+DONE libreface 23/real/Fear: 82/82 valid (18.7s)
+START libreface 23/real/Happy 98 frames
+DONE libreface 23/real/Happy: 98/98 valid (22.3s)
+START libreface 23/real/Sad 101 frames
+DONE libreface 23/real/Sad: 101/101 valid (23.1s)
+START libreface 23/real/Surprise 103 frames
+DONE libreface 23/real/Surprise: 103/103 valid (21.5s)
+START libreface 24/fake/Angry 77 frames
+DONE libreface 24/fake/Angry: 77/77 valid (105.1s)
+START libreface 24/fake/Disgust 83 frames
+DONE libreface 24/fake/Disgust: 83/83 valid (120.0s)
+START libreface 24/fake/Fear 83 frames
+DONE libreface 24/fake/Fear: 83/83 valid (132.1s)
+START libreface 24/fake/Happy 82 frames
+DONE libreface 24/fake/Happy: 82/82 valid (26.2s)
+START libreface 24/fake/Sad 85 frames
+DONE libreface 24/fake/Sad: 85/85 valid (106.5s)
+START libreface 24/fake/Surprise 83 frames
+DONE libreface 24/fake/Surprise: 83/83 valid (70.4s)
+START libreface 24/real/Angry 90 frames
+DONE libreface 24/real/Angry: 90/90 valid (19.9s)
+START libreface 24/real/Disgust 79 frames
+DONE libreface 24/real/Disgust: 79/79 valid (17.6s)
+START libreface 24/real/Fear 97 frames
+DONE libreface 24/real/Fear: 97/97 valid (28.5s)
+START libreface 24/real/Happy 102 frames
+DONE libreface 24/real/Happy: 102/102 valid (25.2s)
+START libreface 24/real/Sad 104 frames
+DONE libreface 24/real/Sad: 104/104 valid (24.0s)
+START libreface 24/real/Surprise 96 frames
+DONE libreface 24/real/Surprise: 96/96 valid (22.6s)
+START libreface 25/fake/Angry 81 frames
+DONE libreface 25/fake/Angry: 81/81 valid (18.0s)
+START libreface 25/fake/Disgust 78 frames
+DONE libreface 25/fake/Disgust: 78/78 valid (17.0s)
+START libreface 25/fake/Fear 82 frames
+DONE libreface 25/fake/Fear: 82/82 valid (18.0s)
+START libreface 25/fake/Happy 80 frames
+DONE libreface 25/fake/Happy: 80/80 valid (17.7s)
+START libreface 25/fake/Sad 85 frames
+DONE libreface 25/fake/Sad: 85/85 valid (18.6s)
+START libreface 25/fake/Surprise 82 frames
+DONE libreface 25/fake/Surprise: 82/82 valid (18.2s)
+START libreface 25/real/Angry 98 frames
+DONE libreface 25/real/Angry: 98/98 valid (21.3s)
+START libreface 25/real/Disgust 87 frames
+DONE libreface 25/real/Disgust: 87/87 valid (19.6s)
+START libreface 25/real/Fear 99 frames
+DONE libreface 25/real/Fear: 99/99 valid (22.5s)
+START libreface 25/real/Happy 97 frames
+DONE libreface 25/real/Happy: 97/97 valid (22.3s)
+START libreface 25/real/Sad 103 frames
+DONE libreface 25/real/Sad: 103/103 valid (22.8s)
+START libreface 25/real/Surprise 95 frames
+DONE libreface 25/real/Surprise: 95/95 valid (21.4s)
+START libreface 26/fake/Angry 102 frames
+DONE libreface 26/fake/Angry: 102/102 valid (23.6s)
+START libreface 26/fake/Disgust 94 frames
+DONE libreface 26/fake/Disgust: 94/94 valid (21.6s)
+START libreface 26/fake/Fear 97 frames
+DONE libreface 26/fake/Fear: 97/97 valid (21.6s)
+START libreface 26/fake/Happy 92 frames
+DONE libreface 26/fake/Happy: 92/92 valid (20.9s)
+START libreface 26/fake/Sad 96 frames
+DONE libreface 26/fake/Sad: 96/96 valid (22.0s)
+START libreface 26/fake/Surprise 94 frames
+DONE libreface 26/fake/Surprise: 94/94 valid (20.6s)
+START libreface 26/real/Angry 102 frames
+DONE libreface 26/real/Angry: 102/102 valid (22.7s)
+START libreface 26/real/Disgust 116 frames
+DONE libreface 26/real/Disgust: 116/116 valid (26.6s)
+START libreface 26/real/Fear 113 frames
+DONE libreface 26/real/Fear: 113/113 valid (25.2s)
+START libreface 26/real/Happy 97 frames
+DONE libreface 26/real/Happy: 97/97 valid (22.8s)
+START libreface 26/real/Sad 121 frames
+DONE libreface 26/real/Sad: 121/121 valid (27.0s)
+START libreface 26/real/Surprise 119 frames
+DONE libreface 26/real/Surprise: 119/119 valid (26.3s)
+START libreface 27/fake/Angry 110 frames
+DONE libreface 27/fake/Angry: 110/110 valid (23.3s)
+START libreface 27/fake/Disgust 97 frames
+DONE libreface 27/fake/Disgust: 97/97 valid (21.0s)
+START libreface 27/fake/Fear 97 frames
+DONE libreface 27/fake/Fear: 97/97 valid (22.3s)
+START libreface 27/fake/Happy 97 frames
+DONE libreface 27/fake/Happy: 97/97 valid (20.8s)
+START libreface 27/fake/Sad 98 frames
+DONE libreface 27/fake/Sad: 98/98 valid (20.8s)
+START libreface 27/fake/Surprise 95 frames
+DONE libreface 27/fake/Surprise: 95/95 valid (21.6s)
+START libreface 27/real/Angry 119 frames
+DONE libreface 27/real/Angry: 119/119 valid (27.2s)
+START libreface 27/real/Disgust 111 frames
+DONE libreface 27/real/Disgust: 111/111 valid (25.2s)
+START libreface 27/real/Fear 119 frames
+DONE libreface 27/real/Fear: 119/119 valid (26.9s)
+START libreface 27/real/Happy 114 frames
+DONE libreface 27/real/Happy: 114/114 valid (24.3s)
+START libreface 27/real/Sad 115 frames
+DONE libreface 27/real/Sad: 115/115 valid (26.0s)
+START libreface 27/real/Surprise 117 frames
+DONE libreface 27/real/Surprise: 117/117 valid (24.7s)
+START libreface 28/fake/Angry 95 frames
+DONE libreface 28/fake/Angry: 95/95 valid (22.2s)
+START libreface 28/fake/Disgust 95 frames
+DONE libreface 28/fake/Disgust: 95/95 valid (22.1s)
+START libreface 28/fake/Fear 97 frames
+DONE libreface 28/fake/Fear: 97/97 valid (21.9s)
+START libreface 28/fake/Happy 95 frames
+DONE libreface 28/fake/Happy: 95/95 valid (21.9s)
+START libreface 28/fake/Sad 94 frames
+DONE libreface 28/fake/Sad: 94/94 valid (21.1s)
+START libreface 28/fake/Surprise 96 frames
+DONE libreface 28/fake/Surprise: 96/96 valid (21.8s)
+START libreface 28/real/Angry 114 frames
+DONE libreface 28/real/Angry: 114/114 valid (29.3s)
+START libreface 28/real/Disgust 103 frames
+DONE libreface 28/real/Disgust: 103/103 valid (41.2s)
+START libreface 28/real/Fear 108 frames
+DONE libreface 28/real/Fear: 108/108 valid (31.1s)
+START libreface 28/real/Happy 130 frames
+DONE libreface 28/real/Happy: 130/130 valid (30.0s)
+START libreface 28/real/Sad 120 frames
+DONE libreface 28/real/Sad: 120/120 valid (27.4s)
+START libreface 28/real/Surprise 112 frames
+DONE libreface 28/real/Surprise: 112/112 valid (40.7s)
+START libreface 29/fake/Angry 97 frames
+DONE libreface 29/fake/Angry: 97/97 valid (22.2s)
+START libreface 29/fake/Disgust 95 frames
+DONE libreface 29/fake/Disgust: 95/95 valid (21.3s)
+START libreface 29/fake/Fear 97 frames
+DONE libreface 29/fake/Fear: 97/97 valid (22.7s)
+START libreface 29/fake/Happy 94 frames
+DONE libreface 29/fake/Happy: 94/94 valid (21.4s)
+START libreface 29/fake/Sad 96 frames
+DONE libreface 29/fake/Sad: 96/96 valid (22.8s)
+START libreface 29/fake/Surprise 96 frames
+DONE libreface 29/fake/Surprise: 96/96 valid (22.5s)
+START libreface 29/real/Angry 121 frames
+DONE libreface 29/real/Angry: 121/121 valid (26.7s)
+START libreface 29/real/Disgust 105 frames
+DONE libreface 29/real/Disgust: 105/105 valid (22.9s)
+START libreface 29/real/Fear 121 frames
+DONE libreface 29/real/Fear: 121/121 valid (26.7s)
+START libreface 29/real/Happy 109 frames
+DONE libreface 29/real/Happy: 109/109 valid (24.8s)
+START libreface 29/real/Sad 110 frames
+DONE libreface 29/real/Sad: 110/110 valid (25.2s)
+START libreface 29/real/Surprise 113 frames
+DONE libreface 29/real/Surprise: 113/113 valid (25.5s)
+START libreface 30/fake/Angry 96 frames
+DONE libreface 30/fake/Angry: 96/96 valid (20.9s)
+START libreface 30/fake/Disgust 91 frames
+DONE libreface 30/fake/Disgust: 91/91 valid (19.5s)
+START libreface 30/fake/Fear 97 frames
+DONE libreface 30/fake/Fear: 97/97 valid (21.9s)
+START libreface 30/fake/Happy 95 frames
+DONE libreface 30/fake/Happy: 95/95 valid (20.8s)
+START libreface 30/fake/Sad 96 frames
+DONE libreface 30/fake/Sad: 96/96 valid (21.4s)
+START libreface 30/fake/Surprised 94 frames
+DONE libreface 30/fake/Surprised: 94/94 valid (21.3s)
+START libreface 30/real/Angry 121 frames
+DONE libreface 30/real/Angry: 121/121 valid (26.6s)
+START libreface 30/real/Disgust 93 frames
+DONE libreface 30/real/Disgust: 93/93 valid (19.9s)
+START libreface 30/real/Fear 104 frames
+DONE libreface 30/real/Fear: 104/104 valid (22.7s)
+START libreface 30/real/Happy 106 frames
+DONE libreface 30/real/Happy: 106/106 valid (23.8s)
+START libreface 30/real/Sad 119 frames
+DONE libreface 30/real/Sad: 119/119 valid (28.9s)
+START libreface 30/real/Surprise 145 frames
+DONE libreface 30/real/Surprise: 145/145 valid (32.0s)
+START libreface 31/fake/Angry 96 frames
+DONE libreface 31/fake/Angry: 96/96 valid (20.8s)
+START libreface 31/fake/Disgust 94 frames
+DONE libreface 31/fake/Disgust: 94/94 valid (20.2s)
+START libreface 31/fake/Fear 98 frames
+DONE libreface 31/fake/Fear: 98/98 valid (21.6s)
+START libreface 31/fake/Happy 93 frames
+DONE libreface 31/fake/Happy: 93/93 valid (20.2s)
+START libreface 31/fake/Sad 93 frames
+DONE libreface 31/fake/Sad: 93/93 valid (20.1s)
+START libreface 31/fake/Surprise 95 frames
+DONE libreface 31/fake/Surprise: 95/95 valid (21.0s)
+START libreface 31/real/Angry 132 frames
+DONE libreface 31/real/Angry: 132/132 valid (29.3s)
+START libreface 31/real/Disgust 112 frames
+DONE libreface 31/real/Disgust: 112/112 valid (24.6s)
+START libreface 31/real/Fear 119 frames
+DONE libreface 31/real/Fear: 119/119 valid (31.9s)
+START libreface 31/real/Happy 118 frames
+DONE libreface 31/real/Happy: 118/118 valid (26.2s)
+START libreface 31/real/Sad 114 frames
+DONE libreface 31/real/Sad: 114/114 valid (25.4s)
+START libreface 31/real/Surprise 114 frames
+DONE libreface 31/real/Surprise: 114/114 valid (24.7s)
+START libreface 32/fake/Angry 96 frames
+DONE libreface 32/fake/Angry: 96/96 valid (20.9s)
+START libreface 32/fake/Disgust 99 frames
+DONE libreface 32/fake/Disgust: 99/99 valid (21.6s)
+START libreface 32/fake/Fear 96 frames
+DONE libreface 32/fake/Fear: 96/96 valid (20.9s)
+START libreface 32/fake/Happy 96 frames
+DONE libreface 32/fake/Happy: 96/96 valid (21.7s)
+START libreface 32/fake/Sad 95 frames
+DONE libreface 32/fake/Sad: 95/95 valid (21.2s)
+START libreface 32/fake/Surprise 98 frames
+DONE libreface 32/fake/Surprise: 98/98 valid (21.2s)
+START libreface 32/real/Angry 116 frames
+DONE libreface 32/real/Angry: 116/116 valid (25.5s)
+START libreface 32/real/Disgust 114 frames
+DONE libreface 32/real/Disgust: 114/114 valid (24.6s)
+START libreface 32/real/Fear 123 frames
+DONE libreface 32/real/Fear: 123/123 valid (26.5s)
+START libreface 32/real/Happy 101 frames
+DONE libreface 32/real/Happy: 101/101 valid (23.0s)
+START libreface 32/real/Sad 119 frames
+DONE libreface 32/real/Sad: 119/119 valid (26.0s)
+START libreface 32/real/Surprise 110 frames
+DONE libreface 32/real/Surprise: 110/110 valid (24.2s)
+START libreface 33/fake/Angry 102 frames
+DONE libreface 33/fake/Angry: 102/102 valid (22.5s)
+START libreface 33/fake/Disgust 119 frames
+DONE libreface 33/fake/Disgust: 119/119 valid (28.6s)
+START libreface 33/fake/Fear 97 frames
+DONE libreface 33/fake/Fear: 97/97 valid (22.2s)
+START libreface 33/fake/Happy 96 frames
+DONE libreface 33/fake/Happy: 96/96 valid (22.8s)
+START libreface 33/fake/Sad 99 frames
+DONE libreface 33/fake/Sad: 99/99 valid (22.7s)
+START libreface 33/fake/Surprise 96 frames
+DONE libreface 33/fake/Surprise: 96/96 valid (21.8s)
+START libreface 33/real/Angry 118 frames
+DONE libreface 33/real/Angry: 118/118 valid (26.6s)
+START libreface 33/real/Disgust 108 frames
+DONE libreface 33/real/Disgust: 108/108 valid (24.5s)
+START libreface 33/real/Fear 110 frames
+DONE libreface 33/real/Fear: 110/110 valid (23.9s)
+START libreface 33/real/Happy 117 frames
+DONE libreface 33/real/Happy: 117/117 valid (109.1s)
+START libreface 33/real/Sad 121 frames
+DONE libreface 33/real/Sad: 121/121 valid (26.7s)
+START libreface 33/real/Surprise 123 frames
+DONE libreface 33/real/Surprise: 123/123 valid (27.3s)
+START libreface 34/fake/Angry 101 frames
+DONE libreface 34/fake/Angry: 101/101 valid (21.4s)
+START libreface 34/fake/Disgust 103 frames
+DONE libreface 34/fake/Disgust: 103/103 valid (22.6s)
+START libreface 34/fake/Fear 99 frames
+DONE libreface 34/fake/Fear: 99/99 valid (22.5s)
+START libreface 34/fake/Happy 99 frames
+DONE libreface 34/fake/Happy: 99/99 valid (22.0s)
+START libreface 34/fake/Sad 98 frames
+DONE libreface 34/fake/Sad: 98/98 valid (22.5s)
+START libreface 34/fake/Surprise 96 frames
+DONE libreface 34/fake/Surprise: 96/96 valid (20.7s)
+START libreface 34/real/Angry 111 frames
+DONE libreface 34/real/Angry: 111/111 valid (24.3s)
+START libreface 34/real/Disgust 98 frames
+DONE libreface 34/real/Disgust: 98/98 valid (21.7s)
+START libreface 34/real/Fear 119 frames
+DONE libreface 34/real/Fear: 119/119 valid (26.1s)
+START libreface 34/real/Happy 108 frames
+DONE libreface 34/real/Happy: 108/108 valid (23.4s)
+START libreface 34/real/Sad 121 frames
+DONE libreface 34/real/Sad: 121/121 valid (26.2s)
+START libreface 34/real/Surprise 98 frames
+DONE libreface 34/real/Surprise: 98/98 valid (22.7s)
+START libreface 35/fake/Angry 104 frames
+DONE libreface 35/fake/Angry: 104/104 valid (23.9s)
+START libreface 35/fake/Disgust 98 frames
+DONE libreface 35/fake/Disgust: 98/98 valid (22.7s)
+START libreface 35/fake/Fear 96 frames
+DONE libreface 35/fake/Fear: 96/96 valid (22.9s)
+START libreface 35/fake/Happy 100 frames
+DONE libreface 35/fake/Happy: 100/100 valid (23.2s)
+START libreface 35/fake/Sad 97 frames
+DONE libreface 35/fake/Sad: 97/97 valid (21.1s)
+START libreface 35/fake/Surprise 98 frames
+DONE libreface 35/fake/Surprise: 98/98 valid (23.1s)
+START libreface 35/real/Angry 129 frames
+DONE libreface 35/real/Angry: 129/129 valid (29.5s)
+START libreface 35/real/Disgust 113 frames
+DONE libreface 35/real/Disgust: 113/113 valid (27.5s)
+START libreface 35/real/Fear 120 frames
+DONE libreface 35/real/Fear: 120/120 valid (29.3s)
+START libreface 35/real/Happy 121 frames
+DONE libreface 35/real/Happy: 121/121 valid (27.7s)
+START libreface 35/real/Sad 119 frames
+DONE libreface 35/real/Sad: 119/119 valid (27.0s)
+START libreface 35/real/Surprise 116 frames
+DONE libreface 35/real/Surprise: 116/116 valid (26.3s)
+START libreface 36/fake/Angry 104 frames
+DONE libreface 36/fake/Angry: 104/104 valid (23.5s)
+START libreface 36/fake/Disgust 114 frames
+DONE libreface 36/fake/Disgust: 114/114 valid (26.1s)
+START libreface 36/fake/Fear 97 frames
+DONE libreface 36/fake/Fear: 97/97 valid (22.6s)
+START libreface 36/fake/Happy 96 frames
+DONE libreface 36/fake/Happy: 96/96 valid (21.0s)
+START libreface 36/fake/Sad 98 frames
+DONE libreface 36/fake/Sad: 98/98 valid (22.2s)
+START libreface 36/fake/Surprise 98 frames
+DONE libreface 36/fake/Surprise: 98/98 valid (21.9s)
+START libreface 36/real/Angry 119 frames
+Dropped 3 frames because no landmarks detected by mediapipe in the frame.
+DONE libreface 36/real/Angry: 116/119 valid (25.7s)
+START libreface 36/real/Disgust 99 frames
+DONE libreface 36/real/Disgust: 99/99 valid (22.7s)
+START libreface 36/real/Fear 104 frames
+DONE libreface 36/real/Fear: 104/104 valid (23.2s)
+START libreface 36/real/Happy 102 frames
+DONE libreface 36/real/Happy: 102/102 valid (24.5s)
+START libreface 36/real/Sad 105 frames
+DONE libreface 36/real/Sad: 105/105 valid (23.7s)
+START libreface 36/real/Surprise 77 frames
+DONE libreface 36/real/Surprise: 77/77 valid (17.3s)
+START libreface 37/fake/Angry 102 frames
+DONE libreface 37/fake/Angry: 102/102 valid (23.1s)
+START libreface 37/fake/Disgust 100 frames
+DONE libreface 37/fake/Disgust: 100/100 valid (22.5s)
+START libreface 37/fake/Fear 98 frames
+DONE libreface 37/fake/Fear: 98/98 valid (22.2s)
+START libreface 37/fake/Happy 96 frames
+DONE libreface 37/fake/Happy: 96/96 valid (22.8s)
+START libreface 37/fake/Sad 105 frames
+DONE libreface 37/fake/Sad: 105/105 valid (23.1s)
+START libreface 37/fake/Surprise 97 frames
+DONE libreface 37/fake/Surprise: 97/97 valid (21.4s)
+START libreface 37/real/Angry 111 frames
+DONE libreface 37/real/Angry: 111/111 valid (24.9s)
+START libreface 37/real/Disgust 96 frames
+DONE libreface 37/real/Disgust: 96/96 valid (22.9s)
+START libreface 37/real/Fear 109 frames
+DONE libreface 37/real/Fear: 109/109 valid (24.5s)
+START libreface 37/real/Happy 109 frames
+DONE libreface 37/real/Happy: 109/109 valid (24.4s)
+START libreface 37/real/Sad 118 frames
+DONE libreface 37/real/Sad: 118/118 valid (26.1s)
+START libreface 37/real/Surprise 117 frames
+DONE libreface 37/real/Surprise: 117/117 valid (25.7s)

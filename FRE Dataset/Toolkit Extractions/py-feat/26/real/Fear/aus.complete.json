@@ -1,0 +1,31 @@
+{
+  "frames": 113,
+  "valid_frames": 113,
+  "frame_exceptions": 0,
+  "au_columns": [
+    "AU01",
+    "AU02",
+    "AU04",
+    "AU05",
+    "AU06",
+    "AU07",
+    "AU09",
+    "AU10",
+    "AU11",
+    "AU12",
+    "AU14",
+    "AU15",
+    "AU17",
+    "AU20",
+    "AU23",
+    "AU24",
+    "AU25",
+    "AU26",
+    "AU28",
+    "AU43"
+  ],
+  "elapsed_seconds": 14.908310599974357,
+  "completed_utc": "2026-11-22T21:26:26.504882+00:00",
+  "source_signature": "4490b4d467b4f566d14d8dac8fb85845d30d39304ace399307f38703fa7f04f5",
+  "csv_sha256": "9b6fe59f2110be8fde148b8a451c65c856d5af36f11fda8f3f214b9c51998b7e"
+}

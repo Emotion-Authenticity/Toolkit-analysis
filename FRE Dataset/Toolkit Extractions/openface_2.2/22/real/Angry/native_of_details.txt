@@ -1,0 +1,10 @@
+Input:C:\Users\nadai\Desktop\DESKTOP\FRE Frames\22\real\Angry
+Input full path:C:\Users\nadai\Desktop\DESKTOP\FRE Frames\22\real\Angry
+Camera parameters:1312.5,1312.5,960,540
+Output csv:native.csv
+Gaze: 0
+AUs: 1
+Landmarks 2D: 0
+Landmarks 3D: 0
+Pose: 0
+Shape parameters: 0

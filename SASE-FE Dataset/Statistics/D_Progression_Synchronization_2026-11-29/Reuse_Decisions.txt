@@ -1,0 +1,3 @@
+All pre-existing Statistics files were inventoried and inspected by format before new inference.
+Existing occurrence/mean-intensity tests, three-part progression contrasts and within-condition emotion correlations do not contain the requested ten-bin global profile tests or native frame-pair synchronization metrics.
+Reuse: existing extraction CSVs, AU mapping, validity function, balanced-cohort manifests, RNG and signed-rank effect/FDR helpers. New computations are limited to the requested ten-bin summaries, profile tests and synchronization measurements/comparisons.

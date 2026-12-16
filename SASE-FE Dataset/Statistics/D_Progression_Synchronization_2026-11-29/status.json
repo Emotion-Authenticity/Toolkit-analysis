@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "dataset": "SASE-FE",
+  "trajectory_tests": 1044,
+  "synchronization_tests": 31068,
+  "figure_sets": 216
+}

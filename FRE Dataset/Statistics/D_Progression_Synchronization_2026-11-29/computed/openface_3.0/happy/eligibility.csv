@@ -1,0 +1,17 @@
+dataset,toolkit,emotion,window,measure,AU,n_candidate_participants,n_window_eligible_pairs,n_complete_profile_pairs,excluded_for_window_coverage,excluded_for_empty_segments
+FRE,openface_3.0,happy,whole,occurrence,AU01,37,37,37,0,0
+FRE,openface_3.0,happy,whole,occurrence,AU02,37,37,37,0,0
+FRE,openface_3.0,happy,whole,occurrence,AU04,37,37,37,0,0
+FRE,openface_3.0,happy,whole,occurrence,AU06,37,37,37,0,0
+FRE,openface_3.0,happy,whole,occurrence,AU09,37,37,37,0,0
+FRE,openface_3.0,happy,whole,occurrence,AU12,37,37,37,0,0
+FRE,openface_3.0,happy,whole,occurrence,AU25,37,37,37,0,0
+FRE,openface_3.0,happy,whole,occurrence,AU26,37,37,37,0,0
+FRE,openface_3.0,happy,final_half,occurrence,AU01,37,37,37,0,0
+FRE,openface_3.0,happy,final_half,occurrence,AU02,37,37,37,0,0
+FRE,openface_3.0,happy,final_half,occurrence,AU04,37,37,37,0,0
+FRE,openface_3.0,happy,final_half,occurrence,AU06,37,37,37,0,0
+FRE,openface_3.0,happy,final_half,occurrence,AU09,37,37,37,0,0
+FRE,openface_3.0,happy,final_half,occurrence,AU12,37,37,37,0,0
+FRE,openface_3.0,happy,final_half,occurrence,AU25,37,37,37,0,0
+FRE,openface_3.0,happy,final_half,occurrence,AU26,37,37,37,0,0

@@ -1,0 +1,122 @@
+{
+  "seed": 20261116,
+  "dataset_directory": "SASE-FE",
+  "toolkits": ["openface_2.2", "openface_3.0", "py-feat", "libreface"],
+  "intensity_toolkits": ["openface_2.2", "libreface"],
+  "emotions": ["happy", "sad", "anger", "disgust", "surprise", "contempt"],
+  "occurrence_aus": ["AU01", "AU02", "AU04", "AU06", "AU12"],
+  "intensity_aus": ["AU01", "AU02", "AU04", "AU05", "AU06", "AU09", "AU12", "AU15", "AU17", "AU20", "AU25", "AU26"],
+  "minimum_valid_frame_coverage": 0.8,
+  "thresholds": [0.3, 0.5, 0.7],
+  "primary_threshold": 0.5,
+  "permutations": 10000,
+  "bootstrap_resamples": 2000,
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "regularization_C": [0.01, 0.1, 1.0, 10.0],
+  "positive_class": "genuine",
+  "paired_difference": "posed_minus_genuine",
+  "pair_ranking_ties": "count_as_not_correct",
+  "inference_unit": "subject",
+  "frame_order": "natural_numeric_filename_order",
+  "binning": "numpy.array_split_original_positions_into_three",
+  "sampling_interval": "unknown",
+  "openface3_au_order_verified": false,
+  "openface3_demo_mapping_accepted": true,
+  "openface3_au_order_status": "official_demo_labels_adopted_by_explicit_user_instruction_2026-11-18; not_independently_checkpoint_verified",
+  "openface3_au_order": ["AU01", "AU02", "AU04", "AU06", "AU09", "AU12", "AU25", "AU26"],
+  "openface3_mapping_source": "https://github.com/CMU-MultiComp-Lab/OpenFace-3.0/blob/main/demo2.py",
+  "label_mapping_source": "existing experiment pipeline/configs/config.json, verified against extraction metadata",
+  "sequence_labels": {
+    "N2A": ["anger", "genuine"], "H2N2A": ["anger", "posed"],
+    "N2D": ["disgust", "genuine"], "H2N2D": ["disgust", "posed"],
+    "N2H": ["happy", "genuine"], "S2N2H": ["happy", "posed"],
+    "N2S": ["sad", "genuine"], "H2N2S": ["sad", "posed"],
+    "N2Sur": ["surprise", "genuine"], "D2N2Sur": ["surprise", "posed"],
+    "N2C": ["contempt", "genuine"], "H2N2C": ["contempt", "posed"]
+  },
+  "multiplicity": {
+    "experiment_1": "BH across all 120 confirmatory tests",
+    "experiment_2": "BH across all 144 confirmatory mean-intensity tests",
+    "experiment_3": "BH separately across the primary occurrence-progression family and primary intensity-progression family",
+    "secondary": "BH separately within experiment, scenario, modality and secondary feature",
+    "classification_progression": "Holm across four occurrence or two intensity macro-AUC comparisons separately",
+    "classification_toolkits": "Holm within configuration across six occurrence toolkit pairs; intensity one pair per configuration"
+  },
+  "classification_inference": "subject cluster bootstrap of fixed OOF predictions; subject-wise score-swap permutation; conditional on fitted CV models",
+  "requested_ordered_progression_tests": {
+    "requested_date": "2026-11-19",
+    "source_bins": "fixed approximately equal thirds of original retained-frame positions, assigned before excluding detections",
+    "test_A": "CM=M-(E+L)/2; posed-minus-genuine; primary",
+    "test_B": "CEL=L-E; posed-minus-genuine; secondary",
+    "test_C": "paired toolkit effects D_A-D_B; all six occurrence pairs; nominal intensity OF2-LibreFace contrast supplemental",
+    "inference": "10000 participant sign flips; 2000 paired participant bootstrap samples",
+    "multiplicity": "BH separately by modality, feature, and within/between scope; 120 occurrence-within, 144 intensity-within, 180 occurrence-between, 72 nominal intensity-between tests per feature",
+    "intensity_caveat": "nominal-scale raw progression contrasts are not calibrated physical differences; retain companion standardized middle-prominence comparisons",
+    "time_intervals": "unknown; no durations, onset/offset times, velocity, acceleration or physical latency"
+  },
+  "requested_intensity_comparison": {
+    "requested_date": "2026-11-19",
+    "toolkits": ["openface_2.2", "libreface"],
+    "sequence_summary": "mean of valid-frame original 0-5 intensity predictions",
+    "within_toolkit_effect": "posed minus genuine",
+    "within_toolkit_p_values": "10000 paired sign flips; BH-FDR across original 144 intensity tests",
+    "standardized_contrast": "dz_OF2 - dz_LibreFace",
+    "bootstrap": "2000 shared participant index resamples preserving both conditions and both tools; recompute both dz values in every resample",
+    "ci": "nominal 95 percent percentile bootstrap interval for dz_OF2 minus dz_LibreFace",
+    "secondary_magnitude_contrast": "abs(dz_OF2) - abs(dz_LibreFace); signed contrast alone does not measure absolute effect strength"
+  },
+  "requested_pairwise_occurrence_table": {
+    "requested_date": "2026-11-19",
+    "contrasts": {"C1": ["openface_2.2", "openface_3.0"], "C2": ["openface_2.2", "py-feat"], "C3": ["openface_2.2", "libreface"], "C4": ["openface_3.0", "py-feat"], "C5": ["openface_3.0", "libreface"], "C6": ["py-feat", "libreface"]},
+    "effect_definition": "(posed_A-genuine_A)-(posed_B-genuine_B)",
+    "family": "BH-FDR across 180 primary emotion/AU/toolkit-pair contrasts",
+    "inference": "10000 participant sign flips and 2000 paired participant bootstrap resamples",
+    "relation_to_original_tables": "reverse sign of original B-minus-A effects and CI endpoints; identical two-sided p-values and q-values"
+  },
+  "pooled_au_summary_extension": {
+    "requested_date": "2026-11-19",
+    "status_in_plan": "supplemental_cross_emotion_summary",
+    "aggregation": "equal weight to all six emotions within participant before paired testing",
+    "cohort": "participants with all six eligible genuine/posed pairs in all four toolkits for each AU",
+    "inference_unit": "participant_six_emotion_cluster",
+    "multiplicity": "BH-FDR across 20 pooled AU/toolkit tests, separate from emotion-specific analyses"
+  },
+  "within_toolkit_dz_bootstrap_extension": {
+    "requested_date": "2026-11-19",
+    "resamples": 2000,
+    "unit": "participant_genuine_posed_pair",
+    "recomputed_each_resample": ["mean_paired_difference", "cohen_dz"],
+    "interval": "95_percent_percentile",
+    "degenerate_draw_policy": "report undefined draws and omit dz CI if any resample has zero difference variance; never impute dz=0",
+    "p_values": "existing paired sign-flip permutation p-values; BH-FDR across 120 primary tests",
+    "original_mean_intervals": "reproduced using original participant bootstrap draws"
+  },
+  "focused_test_plan": {
+    "requested_date": "2026-11-18",
+    "items": ["within_toolkit_occurrence_permutation", "paired_dz_and_mean_difference_bootstrap_CI", "four_toolkit_friedman", "pairwise_effect_permutation", "two_toolkit_intensity", "ordered_frame_progression", "classification_ROC_AUC"],
+    "friedman_status": "supplemental_user_requested_after_original_results",
+    "friedman_values": "subject-level posed-minus-genuine effects; four toolkits; five shared occurrence AUs",
+    "friedman_primary_features": ["aggregate", "middle_prominence"],
+    "friedman_secondary_feature": "early_to_late",
+    "friedman_p_value": "10000 independent within-subject toolkit-label permutations of tie-corrected Friedman statistic; chi-square p-value also saved",
+    "friedman_multiplicity": "BH across 30 AU-by-emotion tests separately for each feature and sensitivity scenario",
+    "pairwise_followup_policy": "retain prior unconditional paired mean-effect comparisons with their original correction families; no retrospective omnibus gating"
+  },
+  "between_toolkit_extension": {
+    "requested_date": "2026-11-18",
+    "status_in_plan": "supplemental_user_requested_after_original_results",
+    "occurrence_estimand": "mean[(posed_b-genuine_b)-(posed_a-genuine_a)]",
+    "intensity_estimands": ["dz_b-dz_a", "abs(dz_b)-abs(dz_a)"],
+    "occurrence_inference": "10000 subject sign flips; 2000 paired subject bootstrap resamples",
+    "standardized_inference": "10000 within-subject toolkit swaps with dz recomputed; 2000 paired subject bootstrap resamples with dz recomputed; toolkit exchangeability null",
+    "multiplicity": "BH separately for occurrence aggregate, occurrence middle prominence, standardized intensity aggregate, standardized intensity middle prominence; sensitivity scenarios separate; signed and absolute intensity contrasts corrected jointly within family",
+    "primary_test_counts": {"occurrence_effect": 180, "occurrence_progression": 180, "intensity_standardized_effect": 144, "intensity_standardized_progression": 144}
+  },
+  "versions": {
+    "openface_2.2": "OpenFace 2.2.0, static AU models; called OpenFace 2.0 family in research prompt",
+    "openface_3.0": "openface-test 0.1.26, existing MTL_backbone.pth",
+    "py-feat": "Py-Feat 2.1.5 Detectorv1, au_model=xgb, face_model=retinaface, landmark_model=mobilefacenet; emotion/identity/gaze disabled for full extraction",
+    "libreface": "Python package 0.2.0, joint ResNet-18, checkpoint filename combined_repvgg.pt"
+  }
+}

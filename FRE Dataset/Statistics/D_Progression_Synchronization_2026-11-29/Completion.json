@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "all_checks_passed": true,
+  "dataset": "FRE",
+  "verification_checks": 801,
+  "figure_specs": 288,
+  "pngs": 288,
+  "pdfs": 288,
+  "global_tests": 1044,
+  "sync_tests": 31068,
+  "FDR_significant_trajectories": 4,
+  "FDR_significant_sync": 0
+}

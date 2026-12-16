@@ -1,0 +1,15 @@
+{
+  "frames": 333,
+  "au_columns": [
+    "AU01_prob",
+    "AU02_prob",
+    "AU04_prob",
+    "AU06_prob",
+    "AU09_prob",
+    "AU12_prob",
+    "AU25_prob",
+    "AU26_prob"
+  ],
+  "valid_frames": 333,
+  "completed": "2026-11-17T04:51:01+0200"
+}

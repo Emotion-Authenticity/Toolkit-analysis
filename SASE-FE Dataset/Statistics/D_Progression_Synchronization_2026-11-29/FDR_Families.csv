@@ -1,0 +1,17 @@
+analysis,window,measure,family,planned,testable,significant
+global_trajectory,final_half,intensity,intensity,174,174,0
+global_trajectory,final_half,occurrence,occurrence,348,348,1
+global_trajectory,whole,intensity,intensity,174,174,10
+global_trajectory,whole,occurrence,occurrence,348,348,20
+synchronization,final_half,intensity,intensity_pearson,1212,1212,0
+synchronization,final_half,intensity,intensity_spearman,1212,1212,0
+synchronization,final_half,occurrence,activation_order,2622,1893,0
+synchronization,final_half,occurrence,conditional_occurrence,5244,4273,0
+synchronization,final_half,occurrence,cooccurrence,2622,2389,0
+synchronization,final_half,occurrence,jaccard,2622,2340,0
+synchronization,whole,intensity,intensity_pearson,1212,1212,0
+synchronization,whole,intensity,intensity_spearman,1212,1212,0
+synchronization,whole,occurrence,activation_order,2622,2032,0
+synchronization,whole,occurrence,conditional_occurrence,5244,4497,0
+synchronization,whole,occurrence,cooccurrence,2622,2429,22
+synchronization,whole,occurrence,jaccard,2622,2409,0

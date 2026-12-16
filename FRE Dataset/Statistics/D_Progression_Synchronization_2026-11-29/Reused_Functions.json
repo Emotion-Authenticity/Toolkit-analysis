@@ -1,0 +1,26 @@
+[
+  {
+    "function": "valid_mask",
+    "source_file": "C:\\Users\\nadai\\Desktop\\four-toolkits-overleaf\\analysis\\au_data.py",
+    "file_sha256": "b1749bf69f90f9c37e939792c9636b7b98d6dd043dbae90a6162b5072bfd29f8",
+    "source": "def valid_mask(d,columns):\n    return d.success.eq(1).to_numpy() & np.isfinite(d[columns].to_numpy(float)).all(axis=1)\n"
+  },
+  {
+    "function": "rbc",
+    "source_file": "C:\\Users\\nadai\\Desktop\\four-toolkits-overleaf\\analysis\\genuine_vs_posed.py",
+    "file_sha256": "5efb17c777cae92768d3db0ebf8f6768f0bf78106e05339e3200381bfa39a8e3",
+    "source": "def rbc(d):\n    \"\"\"Average nonzero absolute ranks; supports batches on the last axis.\"\"\"\n    d=np.asarray(d,float)\n    rank=rankdata(np.abs(d),axis=-1,method='average')-(d==0).sum(axis=-1,keepdims=True)\n    rank=np.where(d==0,0,rank)\n    denom=rank.sum(axis=-1)\n    return np.divide((rank*np.sign(d)).sum(axis=-1),denom,\n        out=np.full(np.shape(denom),np.nan),where=denom>0)\n"
+  },
+  {
+    "function": "bh_fixed",
+    "source_file": "C:\\Users\\nadai\\Desktop\\four-toolkits-overleaf\\analysis\\genuine_vs_posed.py",
+    "file_sha256": "5efb17c777cae92768d3db0ebf8f6768f0bf78106e05339e3200381bfa39a8e3",
+    "source": "def bh_fixed(values):\n    \"\"\"Keep planned family size including untestable slots, restoring their NaNs.\"\"\"\n    p=np.asarray(values,float);good=np.isfinite(p);filled=np.where(good,p,1.)\n    order=np.argsort(filled);q=np.empty(len(p))\n    q[order]=np.minimum(1,np.minimum.accumulate((filled[order]*len(p)/np.arange(1,len(p)+1))[::-1])[::-1])\n    q[~good]=np.nan\n    return q\n"
+  },
+  {
+    "function": "rng_for",
+    "source_file": "C:\\Users\\nadai\\Desktop\\four-toolkits-overleaf\\analysis\\au_statistics.py",
+    "file_sha256": "78b7b7a987eae5444546afb1f7962e263ec463134d5860a692df4cc15d829812",
+    "source": "def rng_for(seed, *keys):\n    digest = hashlib.sha256(repr((seed, keys)).encode()).digest()\n    return np.random.default_rng(int.from_bytes(digest[:8], 'little'))\n"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "frames": 406,
+  "au_columns": [
+    "au_1",
+    "au_2",
+    "au_4",
+    "au_6",
+    "au_7",
+    "au_10",
+    "au_12",
+    "au_14",
+    "au_15",
+    "au_17",
+    "au_23",
+    "au_24",
+    "au_1_intensity",
+    "au_2_intensity",
+    "au_4_intensity",
+    "au_5_intensity",
+    "au_6_intensity",
+    "au_9_intensity",
+    "au_12_intensity",
+    "au_15_intensity",
+    "au_17_intensity",
+    "au_20_intensity",
+    "au_25_intensity",
+    "au_26_intensity"
+  ],
+  "valid_frames": 406,
+  "completed": "2026-11-17T18:29:07+0200"
+}

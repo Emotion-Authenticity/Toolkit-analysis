@@ -1,0 +1,10 @@
+Input:C:\Users\nadai\Desktop\four-toolkits-overleaf\SASE-FE\43\S2N2H
+Input full path:C:\Users\nadai\Desktop\four-toolkits-overleaf\SASE-FE\43\S2N2H
+Camera parameters:246.094,246.094,135,135
+Output csv:native.csv
+Gaze: 0
+AUs: 1
+Landmarks 2D: 0
+Landmarks 3D: 0
+Pose: 0
+Shape parameters: 0

@@ -1,0 +1,33 @@
+AU/category correlations completed. Seed 20261116; 10000 permutations; 2000 participant-cluster bootstrap resamples.
+
+The six emotions are analyzed separately within genuine and posed conditions. Each AU is correlated with a binary indicator for one emotion (1 = target, 0 = other five emotions within that same condition). Correlations use sequence-level summaries, not individual frames. Positive r means higher measurements for that emotion relative to the other five; negative r means lower measurements.
+
+All exported AUs are included: 58 toolkit/AU occurrence combinations (696 tests) and 29 intensity combinations (348 tests). OpenFace 3 and Py-Feat scores are thresholded at >=0.500 for occurrence, as in the original analysis. Binary occurrence is unchanged. Intensity is analyzed on its original nominal scale.
+
+The balanced cohort has 49 participants and 588 sequences: every participant contributes all 12 original eligible categories. Participant 33 lacks an eligible original contempt pair and is excluded entirely from this new balanced analysis, including ten otherwise eligible sequences. Earlier analyses and results remain unchanged. Additional-AU coverage exclusions, if any, are recorded per AU.
+
+The coefficient is the ordinary point-biserial/Pearson correlation between emotion membership and AU measurement. Bootstrap samples resample participants with replacement, retaining all six emotions within the analyzed condition. No independent-frame or independent-sequence parametric p-values are used. Correlations are not first estimated from six points per participant and then averaged.
+
+Permutation p-values reassign the target indicator to one of six emotion positions within each participant, preserving one target observation per person. The six emotion tests for a given AU/condition share a marginal null sample. This assumes within-participant emotion exchangeability under the null; these exploratory tests are not randomized-protocol causal tests.
+
+BH-FDR pools all occurrence tests across toolkits/AUs/categories (planned 696) and separately all intensity tests (planned 348). Undefined constant-variable tests are labeled and omitted by the original finite-value BH implementation. If any bootstrap draw has undefined r, no CI is imputed.
+
+  modality      toolkit  tests  defined  significant_FDR
+ intensity    libreface    144      144               42
+ intensity openface_2.2    204      204              101
+occurrence    libreface    144      144               47
+occurrence openface_2.2    216      216               96
+occurrence openface_3.0     96       96               42
+occurrence      py-feat    240      240               67
+
+Interpretation: a category association may reflect emotion, elicitation protocol, initial expression, or sequence composition. It is not a genuine-versus-posed contrast within that emotion, a calibrated emotion probability, evidence of emotional authenticity, or proof of AU accuracy. Positive associations need not be unique to a category.
+
+New Friedman tests compare six emotions within each toolkit/AU/condition: 116 occurrence and 58 intensity omnibus tests, BH separately by modality. They are different from the original Friedman comparisons of four toolkits. Kendall W is reported. Existing genuine-versus-posed tests are reused, not rerun.
+
+Wilcoxon post-hoc tests compare all 15 emotion pairs within each AU/condition. Use average ranks for tied magnitudes and omit zero differences. Two-sided sign-flip p-values use exactly 10000 draws. Rank-biserial r is reported; undefined all-zero cases are labeled. BH uses the full planned 1740 occurrence or 870 intensity pairwise family, without shrinking correction after omnibus selection. Interpret a pair as a post-hoc finding only if its pairwise q and its omnibus q are both below .05.
+
+Wilcoxon tests a symmetric paired-difference null, not a distribution-free median difference without further assumptions. There is no separate neutral baseline, so above-neutral activation is not tested. Duration in seconds and physical-time AUC cannot be established from the supplied frames. McNemar/peak-frame and frame-level mixed models are not required for these aggregated-data questions. Adding only a participant random intercept would not fully model within-sequence serial dependence.
+
+Method references: https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html ; https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.friedmanchisquare.html . Primary p-values here use the documented permutation procedures rather than the asymptotic chi-square approximation alone.
+
+All original Statistics files remain unchanged. Source summaries for the original five occurrence AUs and 12 intensity AUs were reused; only additional-AU sequence summaries were constructed from existing validated predictions. No extraction or previous statistical result was rerun.

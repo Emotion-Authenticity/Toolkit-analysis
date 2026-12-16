@@ -1,0 +1,17 @@
+dataset,toolkit,emotion,window,measure,AU,n_candidate_participants,n_window_eligible_pairs,n_complete_profile_pairs,excluded_for_window_coverage,excluded_for_empty_segments
+SASE-FE,openface_3.0,surprise,whole,occurrence,AU01,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,whole,occurrence,AU02,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,whole,occurrence,AU04,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,whole,occurrence,AU06,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,whole,occurrence,AU09,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,whole,occurrence,AU12,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,whole,occurrence,AU25,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,whole,occurrence,AU26,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,final_half,occurrence,AU01,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,final_half,occurrence,AU02,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,final_half,occurrence,AU04,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,final_half,occurrence,AU06,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,final_half,occurrence,AU09,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,final_half,occurrence,AU12,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,final_half,occurrence,AU25,49,49,49,0,0
+SASE-FE,openface_3.0,surprise,final_half,occurrence,AU26,49,49,49,0,0

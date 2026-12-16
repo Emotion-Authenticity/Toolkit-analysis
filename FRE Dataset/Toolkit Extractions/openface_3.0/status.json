@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "toolkit": "openface_3.0",
+  "pid": 58048,
+  "started_utc": "2026-11-22T19:12:09.506047+00:00",
+  "total_sequences": 444,
+  "total_frames": 38172,
+  "completed_sequences": 444,
+  "processed_frames": 38172,
+  "successful_frames": 38172,
+  "failed_sequences": 0,
+  "frame_exceptions": 0,
+  "current_sequence": "37/real/Surprise",
+  "package_version": "0.1.26",
+  "elapsed_seconds": 26575.303334200056,
+  "finished_utc": "2026-11-23T02:35:05.484366+00:00"
+}

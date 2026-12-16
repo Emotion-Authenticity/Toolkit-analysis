@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "pid": 25952,
+  "tool": "libreface",
+  "total_sequences": 600,
+  "completed_sequences": 600,
+  "failed_sequences": 0,
+  "started": "2026-11-16T21:53:27+0200",
+  "frame_step": 1,
+  "current_sequence": "50/S2N2H"
+}

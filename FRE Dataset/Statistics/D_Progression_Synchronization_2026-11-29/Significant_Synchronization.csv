@@ -1,0 +1,1 @@
+AU_A,AU_B,metric,family,n_pairs,n_nonzero_pairs,genuine_mean,posed_mean,mean_difference,median_difference,rank_biserial_r,W,p_value,mean_ci_low,mean_ci_high,r_ci_low,r_ci_high,defined_rank_bootstrap_resamples,status,dataset,toolkit,emotion,window,measure,difference_direction,q_value,significant_FDR,direction,exploratory_unadjusted_only
